@@ -1,0 +1,1865 @@
+{
+ "_comment": "Plume's own brushes (not imported from Tilt Brush; edit by hand). GUIDs are uuid5 of 'plume.castle.<piece>' and must never change: saved sketches reference them.",
+ "brushes": [
+  {
+   "guid": "3a3a6431-95a8-56dd-83bf-8187f3c07866",
+   "name": "CastleWall",
+   "description": "Wall",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleWall",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "wall"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleWall-3a3a6431-95a8-56dd-83bf-8187f3c07866/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "07aecbec-ffcd-5b99-97fc-a12837461894",
+   "name": "CastleBrickWall",
+   "description": "Brick Wall",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleBrickWall",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "brickWall"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleBrickWall-07aecbec-ffcd-5b99-97fc-a12837461894/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "f2fee87b-fc96-5247-b5f6-1c669a3de434",
+   "name": "CastleRampart",
+   "description": "Rampart",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleRampart",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "rampart"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleRampart-f2fee87b-fc96-5247-b5f6-1c669a3de434/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "ef79a8b5-e75c-5925-948e-2218d5e79a24",
+   "name": "CastleTower",
+   "description": "Tower",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleTower",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "tower"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleTower-ef79a8b5-e75c-5925-948e-2218d5e79a24/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "d32290d3-6414-534b-863d-2a8ceb9286a7",
+   "name": "CastleSpire",
+   "description": "Spire",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleSpire",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "spire"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleSpire-d32290d3-6414-534b-863d-2a8ceb9286a7/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "03e3b8cb-a45a-58d7-b066-48b2fe321417",
+   "name": "CastleKeep",
+   "description": "Keep",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleKeep",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "keep"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleKeep-03e3b8cb-a45a-58d7-b066-48b2fe321417/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "e063c81d-4828-5584-9417-67f63b3b6f3c",
+   "name": "CastleGatehouse",
+   "description": "Gatehouse",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleGatehouse",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "gatehouse"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleGatehouse-e063c81d-4828-5584-9417-67f63b3b6f3c/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "ab961a2f-0f89-52ea-a38d-667581ffb7ee",
+   "name": "CastleBridge",
+   "description": "Bridge",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleBridge",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "bridge"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleBridge-ab961a2f-0f89-52ea-a38d-667581ffb7ee/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "392e1c4f-a817-5fa4-b492-cf5342a080e7",
+   "name": "CastleStairs",
+   "description": "Stairs",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleStairs",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "stairs"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleStairs-392e1c4f-a817-5fa4-b492-cf5342a080e7/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "94a2163c-7576-5241-b10a-1f24f33a2036",
+   "name": "CastleLadder",
+   "description": "Ladder",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleLadder",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "ladder"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleLadder-94a2163c-7576-5241-b10a-1f24f33a2036/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "5a0c1853-0510-530b-beb5-23c80c4e6ad6",
+   "name": "CastleRoof",
+   "description": "Roof",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleRoof",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "roof"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleRoof-5a0c1853-0510-530b-beb5-23c80c4e6ad6/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "32a5af0d-4d26-5eb1-b23e-1e4c9c7e83ac",
+   "name": "CastleVillage",
+   "description": "Village",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleVillage",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "village"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleVillage-32a5af0d-4d26-5eb1-b23e-1e4c9c7e83ac/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "4b0019dd-ef3d-5832-822c-bee1ca1683cd",
+   "name": "CastleKnights",
+   "description": "Knights",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleKnights",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "knights"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleKnights-4b0019dd-ef3d-5832-822c-bee1ca1683cd/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "03d6b961-bea3-52b8-a427-2db18c32533e",
+   "name": "CastleBanner",
+   "description": "Banner",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleBanner",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "banner"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleBanner-03d6b961-bea3-52b8-a427-2db18c32533e/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "91918691-acba-541b-8db1-ebec340c5269",
+   "name": "CastleIsland",
+   "description": "Island",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleIsland",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "island"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleIsland-91918691-acba-541b-8db1-ebec340c5269/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "e0957993-3349-52fa-b266-a4d26bf9e42f",
+   "name": "CastleTrees",
+   "description": "Trees",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleTrees",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "trees"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleTrees-e0957993-3349-52fa-b266-a4d26bf9e42f/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "3c202c06-b8e7-55a9-98a1-466229f089ce",
+   "name": "CastleWindmill",
+   "description": "Windmill",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleWindmill",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "windmill"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleWindmill-3c202c06-b8e7-55a9-98a1-466229f089ce/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "38829a70-6b35-5f05-833c-4f56e75b3eb7",
+   "name": "CastleChapel",
+   "description": "Chapel",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleChapel",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "chapel"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleChapel-38829a70-6b35-5f05-833c-4f56e75b3eb7/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "394703c5-d6de-540d-a005-323a46893167",
+   "name": "CastleWell",
+   "description": "Well",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleWell",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "well"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleWell-394703c5-d6de-540d-a005-323a46893167/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "cb26116f-ebbe-57e9-ba0e-2ae96b2f67d9",
+   "name": "CastleTents",
+   "description": "Tents",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleTents",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "tents"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleTents-cb26116f-ebbe-57e9-ba0e-2ae96b2f67d9/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "586d4173-248d-5ecc-8395-074937a37716",
+   "name": "CastleMarket",
+   "description": "Market",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleMarket",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "market"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleMarket-586d4173-248d-5ecc-8395-074937a37716/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "fc189374-8cda-51ff-a0d4-911d18e22a84",
+   "name": "CastlePalisade",
+   "description": "Palisade",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastlePalisade",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "palisade"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastlePalisade-fc189374-8cda-51ff-a0d4-911d18e22a84/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "0ad3b3bc-a930-57b4-9c03-2daeccbbfc9d",
+   "name": "CastleRoad",
+   "description": "Road",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleRoad",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "road"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleRoad-0ad3b3bc-a930-57b4-9c03-2daeccbbfc9d/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "68b1762f-7d4d-5dda-b0fc-9ee7d4b1ce93",
+   "name": "CastleRiver",
+   "description": "River",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleRiver",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "river"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleRiver-68b1762f-7d4d-5dda-b0fc-9ee7d4b1ce93/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "41a15c58-5f5f-57ff-9a22-b540c041fe7a",
+   "name": "CastleCart",
+   "description": "Cart",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleCart",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "cart"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleCart-41a15c58-5f5f-57ff-9a22-b540c041fe7a/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "fcc7963f-79a8-5455-b206-92e14cc282cd",
+   "name": "CastleCatapult",
+   "description": "Catapult",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleCatapult",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "catapult"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleCatapult-fcc7963f-79a8-5455-b206-92e14cc282cd/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "5536fc21-43ef-58c3-ab02-2d7b84bbeeb7",
+   "name": "CastleCavalry",
+   "description": "Cavalry",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleCavalry",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "cavalry"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleCavalry-5536fc21-43ef-58c3-ab02-2d7b84bbeeb7/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "f7cfaa67-f4b7-5dfb-906e-1deec4ac247e",
+   "name": "CastleDragon",
+   "description": "Dragon",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleDragon",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "dragon"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleDragon-f7cfaa67-f4b7-5dfb-906e-1deec4ac247e/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "e029bdd4-6de4-5133-9d3c-4e1192baac62",
+   "name": "CastleCliff",
+   "description": "Cliff",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleCliff",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "cliff"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleCliff-e029bdd4-6de4-5133-9d3c-4e1192baac62/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  },
+  {
+   "guid": "554eef96-8d92-58ef-bb25-ac8b9f0e7986",
+   "name": "CastleField",
+   "description": "Field",
+   "folder": "Plume",
+   "path": "Plume/Castle/CastleField",
+   "experimental": false,
+   "shipping": true,
+   "guiOrder": null,
+   "experimentalGuiOrder": null,
+   "hiddenInGui": false,
+   "compatOnly": false,
+   "supersedes": null,
+   "looksIdentical": false,
+   "nondeterministic": false,
+   "geometry": {
+    "class": "PlumeCastle",
+    "params": {
+     "piece": "field"
+    }
+   },
+   "material": {
+    "shader": "Plume/Kit",
+    "shaderFile": null,
+    "keywords": [],
+    "textures": {
+     "Icon": "CastleField-554eef96-8d92-58ef-bb25-ac8b9f0e7986/icon.png"
+    },
+    "floats": {},
+    "colors": {
+     "Color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "blendMode": "opaque",
+   "renderBackfaces": false,
+   "backIsInvisible": false,
+   "backfaceHueShift": 0,
+   "audioReactive": false,
+   "brushSizeRange": [
+    0.15,
+    1.5
+   ],
+   "pressureSizeRange": [
+    1,
+    1
+   ],
+   "pressureOpacityRange": [
+    1,
+    1
+   ],
+   "opacity": 1,
+   "randomizeAlpha": false,
+   "m11Compatibility": false,
+   "tubeStoreRadiusInTexcoord0Z": false,
+   "useBloomSwatchOnColorPicker": false,
+   "supportsSimplification": false
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+DerivedData.noindex/
+build/
+.build/
+.swiftpm/
+__pycache__/
+*.ipa
+*.xcarchive
+Config/Local.xcconfig

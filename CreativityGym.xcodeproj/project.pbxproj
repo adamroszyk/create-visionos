@@ -1,0 +1,779 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 90;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0000000000000000000002A0 /* PlumeMath in Frameworks */ = {isa = PBXBuildFile; productRef = 0000000000000000000002B0 /* PlumeMath */; };
+		0000000000000000000002A1 /* MiniZip in Frameworks */ = {isa = PBXBuildFile; productRef = 0000000000000000000002B1 /* MiniZip */; };
+		0000000000000000000002A2 /* TiltFormat in Frameworks */ = {isa = PBXBuildFile; productRef = 0000000000000000000002B2 /* TiltFormat */; };
+		0000000000000000000002A3 /* BrushKit in Frameworks */ = {isa = PBXBuildFile; productRef = 0000000000000000000002B3 /* BrushKit */; };
+		0000000000000000000002A4 /* StrokeKit in Frameworks */ = {isa = PBXBuildFile; productRef = 0000000000000000000002B4 /* StrokeKit */; };
+		0000000000000000000002A5 /* SketchModel in Frameworks */ = {isa = PBXBuildFile; productRef = 0000000000000000000002B5 /* SketchModel */; };
+		0000000000000000000002A6 /* PlumeInput in Frameworks */ = {isa = PBXBuildFile; productRef = 0000000000000000000002B6 /* PlumeInput */; };
+		0000000000000000000002A7 /* PlumeUI in Frameworks */ = {isa = PBXBuildFile; productRef = 0000000000000000000002B7 /* PlumeUI */; };
+		0000000000000000000002A8 /* StudioKit in Frameworks */ = {isa = PBXBuildFile; productRef = 0000000000000000000002B8 /* StudioKit */; };
+		0000000000000000000002A9 /* PlumeRender in Frameworks */ = {isa = PBXBuildFile; productRef = 0000000000000000000002B9 /* PlumeRender */; };
+		000000000000000000000311 /* Brushes in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000301 /* Brushes */; };
+		000000000000000000000312 /* Environments in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000302 /* Environments */; };
+		000000000000000000000313 /* Samples in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000303 /* Samples */; };
+		000000000000000000000314 /* Starters in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000304 /* Starters */; };
+		000000000000000000000315 /* TiltBrush in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000305 /* TiltBrush */; };
+		000000000000000000000316 /* NOTICE in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000306 /* NOTICE */; };
+		000000000000000000000317 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000307 /* LICENSE */; };
+		000000000000000000000318 /* THIRD_PARTY_ASSETS.md in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000308 /* THIRD_PARTY_ASSETS.md */; };
+		000000000000000000000320 /* CreativityGymWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 000000000000000000000121 /* CreativityGymWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		000000000000000260000000 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000200000000;
+			remoteInfo = CreativityGymWidgets;
+		};
+		000000000000000360000000 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000100000000;
+			remoteInfo = CreativityGym;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		000000000000000150000000 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				000000000000000000000320 /* CreativityGymWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		000000000000000000000030 /* Exceptions for "CreativityGym" folder in "CreativityGym" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 000000000000000100000000 /* CreativityGym */;
+		};
+		000000000000000000000031 /* Exceptions for "CreativityGym" folder in "CreativityGymWidgets" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Widget/PaintingFrameView.swift,
+				Widget/WidgetShared.swift,
+			);
+			target = 000000000000000200000000 /* CreativityGymWidgets */;
+		};
+		000000000000000000000032 /* Exceptions for "CreativityGymWidgets" folder in "CreativityGymWidgets" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 000000000000000200000000 /* CreativityGymWidgets */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000120 /* CreativityGym.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CreativityGym.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000121 /* CreativityGymWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CreativityGymWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000122 /* CreativityGymTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CreativityGymTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000301 /* Brushes */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Brushes; path = Resources/Brushes; sourceTree = SOURCE_ROOT; };
+		000000000000000000000302 /* Environments */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Environments; path = Resources/Environments; sourceTree = SOURCE_ROOT; };
+		000000000000000000000303 /* Samples */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Samples; path = Resources/Samples; sourceTree = SOURCE_ROOT; };
+		000000000000000000000304 /* Starters */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Starters; path = Resources/Starters; sourceTree = SOURCE_ROOT; };
+		000000000000000000000305 /* TiltBrush */ = {isa = PBXFileReference; lastKnownFileType = folder; name = TiltBrush; path = Packages/PlumeCore/Fixtures/TiltBrush; sourceTree = SOURCE_ROOT; };
+		000000000000000000000306 /* NOTICE */ = {isa = PBXFileReference; lastKnownFileType = text; name = NOTICE; path = NOTICE; sourceTree = SOURCE_ROOT; };
+		000000000000000000000307 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; name = LICENSE; path = LICENSE; sourceTree = SOURCE_ROOT; };
+		000000000000000000000308 /* THIRD_PARTY_ASSETS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = THIRD_PARTY_ASSETS.md; path = Resources/THIRD_PARTY_ASSETS.md; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		000000000000000000000010 /* CreativityGym */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				000000000000000000000030 /* Exceptions for "CreativityGym" folder in "CreativityGym" target */,
+				000000000000000000000031 /* Exceptions for "CreativityGym" folder in "CreativityGymWidgets" target */,
+			);
+			path = CreativityGym;
+			sourceTree = "<group>";
+		};
+		000000000000000000000011 /* CreativityGymWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				000000000000000000000032 /* Exceptions for "CreativityGymWidgets" folder in "CreativityGymWidgets" target */,
+			);
+			path = CreativityGymWidgets;
+			sourceTree = "<group>";
+		};
+		000000000000000000000012 /* CreativityGymTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CreativityGymTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000130000000 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				0000000000000000000002A0 /* PlumeMath in Frameworks */,
+				0000000000000000000002A1 /* MiniZip in Frameworks */,
+				0000000000000000000002A2 /* TiltFormat in Frameworks */,
+				0000000000000000000002A3 /* BrushKit in Frameworks */,
+				0000000000000000000002A4 /* StrokeKit in Frameworks */,
+				0000000000000000000002A5 /* SketchModel in Frameworks */,
+				0000000000000000000002A6 /* PlumeInput in Frameworks */,
+				0000000000000000000002A7 /* PlumeUI in Frameworks */,
+				0000000000000000000002A8 /* StudioKit in Frameworks */,
+				0000000000000000000002A9 /* PlumeRender in Frameworks */,
+			);
+		};
+		000000000000000230000000 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		000000000000000330000000 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000010 /* CreativityGym */,
+				000000000000000000000011 /* CreativityGymWidgets */,
+				000000000000000000000012 /* CreativityGymTests */,
+				000000000000000000000021 /* Resources */,
+				000000000000000000000020 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000020 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000120 /* CreativityGym.app */,
+				000000000000000000000121 /* CreativityGymWidgets.appex */,
+				000000000000000000000122 /* CreativityGymTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000021 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000301 /* Brushes */,
+				000000000000000000000302 /* Environments */,
+				000000000000000000000303 /* Samples */,
+				000000000000000000000304 /* Starters */,
+				000000000000000000000305 /* TiltBrush */,
+				000000000000000000000306 /* NOTICE */,
+				000000000000000000000307 /* LICENSE */,
+				000000000000000000000308 /* THIRD_PARTY_ASSETS.md */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000100000000 /* CreativityGym */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000110000000 /* Build configuration list for PBXNativeTarget "CreativityGym" */;
+			buildPhases = (
+				000000000000000120000000 /* Sources */,
+				000000000000000130000000 /* Frameworks */,
+				000000000000000140000000 /* Resources */,
+				000000000000000150000000 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				000000000000000250000000 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				000000000000000000000010 /* CreativityGym */,
+			);
+			name = CreativityGym;
+			packageProductDependencies = (
+				0000000000000000000002B0 /* PlumeMath */,
+				0000000000000000000002B1 /* MiniZip */,
+				0000000000000000000002B2 /* TiltFormat */,
+				0000000000000000000002B3 /* BrushKit */,
+				0000000000000000000002B4 /* StrokeKit */,
+				0000000000000000000002B5 /* SketchModel */,
+				0000000000000000000002B6 /* PlumeInput */,
+				0000000000000000000002B7 /* PlumeUI */,
+				0000000000000000000002B8 /* StudioKit */,
+				0000000000000000000002B9 /* PlumeRender */,
+			);
+			productName = MyApp;
+			productReference = 000000000000000000000120 /* CreativityGym.app */;
+			productType = "com.apple.product-type.application";
+		};
+		000000000000000200000000 /* CreativityGymWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000210000000 /* Build configuration list for PBXNativeTarget "CreativityGymWidgets" */;
+			buildPhases = (
+				000000000000000220000000 /* Sources */,
+				000000000000000230000000 /* Frameworks */,
+				000000000000000240000000 /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				000000000000000000000011 /* CreativityGymWidgets */,
+			);
+			name = CreativityGymWidgets;
+			productName = CreativityGymWidgets;
+			productReference = 000000000000000000000121 /* CreativityGymWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		000000000000000300000000 /* CreativityGymTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000310000000 /* Build configuration list for PBXNativeTarget "CreativityGymTests" */;
+			buildPhases = (
+				000000000000000320000000 /* Sources */,
+				000000000000000330000000 /* Frameworks */,
+				000000000000000340000000 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				000000000000000350000000 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				000000000000000000000012 /* CreativityGymTests */,
+			);
+			name = CreativityGymTests;
+			productName = CreativityGymTests;
+			productReference = 000000000000000000000122 /* CreativityGymTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXTargetDependency section */
+		000000000000000250000000 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000200000000 /* CreativityGymWidgets */;
+			targetProxy = 000000000000000260000000 /* PBXContainerItemProxy */;
+		};
+		000000000000000350000000 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000100000000 /* CreativityGym */;
+			targetProxy = 000000000000000360000000 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXProject section */
+		000000000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					000000000000000100000000 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					000000000000000200000000 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					000000000000000300000000 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = 000000000000000100000000;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000010000000 /* Build configuration list for PBXProject "CreativityGym" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000001;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0000000000000000000002D1 /* XCLocalSwiftPackageReference "Packages/PlumeCore" */,
+				0000000000000000000002D2 /* XCLocalSwiftPackageReference "Packages/PlumeRender" */,
+			);
+			preferredProjectObjectVersion = 90;
+			productRefGroup = 000000000000000000000020 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000100000000 /* CreativityGym */,
+				000000000000000200000000 /* CreativityGymWidgets */,
+				000000000000000300000000 /* CreativityGymTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000140000000 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+				000000000000000000000311 /* Brushes in Resources */,
+				000000000000000000000312 /* Environments in Resources */,
+				000000000000000000000313 /* Samples in Resources */,
+				000000000000000000000314 /* Starters in Resources */,
+				000000000000000000000315 /* TiltBrush in Resources */,
+				000000000000000000000316 /* NOTICE in Resources */,
+				000000000000000000000317 /* LICENSE in Resources */,
+				000000000000000000000318 /* THIRD_PARTY_ASSETS.md in Resources */,
+			);
+		};
+		000000000000000240000000 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		000000000000000340000000 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000120000000 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		000000000000000220000000 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		000000000000000320000000 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000011000000 /* Debug configuration for PBXProject "CreativityGym" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DRIVERKIT_DEPLOYMENT_TARGET = 27.0;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PROJECT_UNIQUE_VALUE = IJBOL250;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TVOS_DEPLOYMENT_TARGET = 27.0;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+				XROS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Debug;
+		};
+		000000000000000012000000 /* Release configuration for PBXProject "CreativityGym" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DRIVERKIT_DEPLOYMENT_TARGET = 27.0;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PROJECT_UNIQUE_VALUE = IJBOL250;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				TVOS_DEPLOYMENT_TARGET = 27.0;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+				XROS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Release;
+		};
+		000000000000000111000000 /* Debug configuration for PBXNativeTarget "CreativityGym" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = CreativityGym/CreativityGym.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CreativityGym/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Create Brush";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.activeoutcome.create;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = xros;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 7;
+			};
+			name = Debug;
+		};
+		000000000000000112000000 /* Release configuration for PBXNativeTarget "CreativityGym" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = CreativityGym/CreativityGym.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				EXCLUDED_SOURCE_FILE_NAMES = TiltBrush;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CreativityGym/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Create Brush";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.activeoutcome.create;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = xros;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 7;
+			};
+			name = Release;
+		};
+		000000000000000211000000 /* Debug configuration for PBXNativeTarget "CreativityGymWidgets" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = CreativityGymWidgets/CreativityGymWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CreativityGymWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.activeoutcome.create.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 7;
+			};
+			name = Debug;
+		};
+		000000000000000212000000 /* Release configuration for PBXNativeTarget "CreativityGymWidgets" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = CreativityGymWidgets/CreativityGymWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CreativityGymWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.activeoutcome.create.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 7;
+			};
+			name = Release;
+		};
+		000000000000000311000000 /* Debug configuration for PBXNativeTarget "CreativityGymTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.activeoutcome.create.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 7;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CreativityGym.app/CreativityGym";
+			};
+			name = Debug;
+		};
+		000000000000000312000000 /* Release configuration for PBXNativeTarget "CreativityGymTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.activeoutcome.create.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 7;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CreativityGym.app/CreativityGym";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000010000000 /* Build configuration list for PBXProject "CreativityGym" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000011000000 /* Debug configuration for PBXProject "CreativityGym" */,
+				000000000000000012000000 /* Release configuration for PBXProject "CreativityGym" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		000000000000000110000000 /* Build configuration list for PBXNativeTarget "CreativityGym" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000111000000 /* Debug configuration for PBXNativeTarget "CreativityGym" */,
+				000000000000000112000000 /* Release configuration for PBXNativeTarget "CreativityGym" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		000000000000000210000000 /* Build configuration list for PBXNativeTarget "CreativityGymWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000211000000 /* Debug configuration for PBXNativeTarget "CreativityGymWidgets" */,
+				000000000000000212000000 /* Release configuration for PBXNativeTarget "CreativityGymWidgets" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		000000000000000310000000 /* Build configuration list for PBXNativeTarget "CreativityGymTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000311000000 /* Debug configuration for PBXNativeTarget "CreativityGymTests" */,
+				000000000000000312000000 /* Release configuration for PBXNativeTarget "CreativityGymTests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		0000000000000000000002D1 /* XCLocalSwiftPackageReference "Packages/PlumeCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/PlumeCore;
+		};
+		0000000000000000000002D2 /* XCLocalSwiftPackageReference "Packages/PlumeRender" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/PlumeRender;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0000000000000000000002B0 /* PlumeMath */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0000000000000000000002D1 /* XCLocalSwiftPackageReference "Packages/PlumeCore" */;
+			productName = PlumeMath;
+		};
+		0000000000000000000002B1 /* MiniZip */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0000000000000000000002D1 /* XCLocalSwiftPackageReference "Packages/PlumeCore" */;
+			productName = MiniZip;
+		};
+		0000000000000000000002B2 /* TiltFormat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0000000000000000000002D1 /* XCLocalSwiftPackageReference "Packages/PlumeCore" */;
+			productName = TiltFormat;
+		};
+		0000000000000000000002B3 /* BrushKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0000000000000000000002D1 /* XCLocalSwiftPackageReference "Packages/PlumeCore" */;
+			productName = BrushKit;
+		};
+		0000000000000000000002B4 /* StrokeKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0000000000000000000002D1 /* XCLocalSwiftPackageReference "Packages/PlumeCore" */;
+			productName = StrokeKit;
+		};
+		0000000000000000000002B5 /* SketchModel */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0000000000000000000002D1 /* XCLocalSwiftPackageReference "Packages/PlumeCore" */;
+			productName = SketchModel;
+		};
+		0000000000000000000002B6 /* PlumeInput */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0000000000000000000002D1 /* XCLocalSwiftPackageReference "Packages/PlumeCore" */;
+			productName = PlumeInput;
+		};
+		0000000000000000000002B7 /* PlumeUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0000000000000000000002D1 /* XCLocalSwiftPackageReference "Packages/PlumeCore" */;
+			productName = PlumeUI;
+		};
+		0000000000000000000002B8 /* StudioKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0000000000000000000002D1 /* XCLocalSwiftPackageReference "Packages/PlumeCore" */;
+			productName = StudioKit;
+		};
+		0000000000000000000002B9 /* PlumeRender */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0000000000000000000002D2 /* XCLocalSwiftPackageReference "Packages/PlumeRender" */;
+			productName = PlumeRender;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 000000000000000000000000 /* Project object */;
+}

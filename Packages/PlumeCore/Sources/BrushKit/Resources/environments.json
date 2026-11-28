@@ -1,0 +1,1350 @@
+{
+ "source": "googlevr/tilt-brush@c5fb867",
+ "environments": [
+  {
+   "name": "Black",
+   "guid": "580b4529-ac50-4fe9-b8d2-635765a14893",
+   "description": "Black",
+   "fog": {
+    "enabled": true,
+    "color": [
+     0.019607844,
+     0.019607844,
+     0.019607844,
+     1
+    ],
+    "density": 0
+   },
+   "clearColor": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "ambientColor": [
+    0.39215687,
+    0.39215687,
+    0.39215687,
+    1
+   ],
+   "skybox": {
+    "exposure": 1,
+    "tint": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "cubemap": null,
+    "colorA": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "colorB": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "environmentPrefab": "EnvironmentPrefabs/AmbientDust",
+   "reflection": {
+    "intensity": 0.3,
+    "cubemap": "Assets/Resources/Cubemaps/threelight_reflection.exr"
+   },
+   "lights": [
+    {
+     "color": [
+      0.4862745,
+      0.50980395,
+      0.61960787,
+      1
+     ],
+     "intensity": 1.6,
+     "rotation": [
+      0.48718503,
+      -0.11247552,
+      0.19481331,
+      0.8438292
+     ],
+     "type": 1,
+     "shadows": true
+    },
+    {
+     "color": [
+      0.7137255,
+      0.7019608,
+      0.5764706,
+      1
+     ],
+     "intensity": 0.6,
+     "rotation": [
+      0.8830222,
+      -0.3213938,
+      0.11697773,
+      0.3213938
+     ],
+     "type": 1,
+     "shadows": false
+    }
+   ],
+   "teleportBoundsHalfWidth": 100,
+   "path": "Assets/Resources/Environments/Black/Black.asset"
+  },
+  {
+   "name": "Blue",
+   "guid": "0ca88298-e5e8-4e94-aad8-4b4f6c80ae52",
+   "description": "Blue",
+   "fog": {
+    "enabled": true,
+    "color": [
+     0.6313726,
+     0.7137255,
+     0.89411765,
+     1
+    ],
+    "density": 0.005
+   },
+   "clearColor": [
+    0.27058825,
+    0.30980393,
+    0.47058824,
+    1
+   ],
+   "ambientColor": [
+    0.20392157,
+    0.29411766,
+    0.36862746,
+    1
+   ],
+   "skybox": {
+    "exposure": 1.46,
+    "tint": [
+     0.4627451,
+     0.5294118,
+     0.69803923,
+     1
+    ],
+    "cubemap": "Assets/Resources/Cubemaps/gradientblue.png",
+    "colorA": [
+     0.18039216,
+     0.23529412,
+     0.4117647,
+     1
+    ],
+    "colorB": [
+     0.35686275,
+     0.39215687,
+     0.6,
+     1
+    ]
+   },
+   "environmentPrefab": "EnvironmentPrefabs/AmbientGrid_Blue",
+   "reflection": {
+    "intensity": 0.8,
+    "cubemap": "Assets/Resources/Cubemaps/threelight_reflection.exr"
+   },
+   "lights": [
+    {
+     "color": [
+      0.9137255,
+      0.827451,
+      1.0431373,
+      1
+     ],
+     "intensity": 1.7,
+     "rotation": [
+      0.48718503,
+      -0.11247552,
+      0.19481331,
+      0.8438292
+     ],
+     "type": 1,
+     "shadows": true
+    },
+    {
+     "color": [
+      0.7137255,
+      0.7019608,
+      0.5764706,
+      1
+     ],
+     "intensity": 0.38,
+     "rotation": [
+      0.8830222,
+      -0.3213938,
+      0.11697773,
+      0.3213938
+     ],
+     "type": 1,
+     "shadows": false
+    }
+   ],
+   "teleportBoundsHalfWidth": 100,
+   "path": "Assets/Resources/Environments/Blue/Blue.asset"
+  },
+  {
+   "name": "DressForm",
+   "guid": "e2e72b76-d443-4721-97e6-f3d49fe98dda",
+   "description": "Dress Form",
+   "fog": {
+    "enabled": true,
+    "color": [
+     0.17254902,
+     0.18039216,
+     0.24313726,
+     1
+    ],
+    "density": 0.007
+   },
+   "clearColor": [
+    0.21960784,
+    0.22745098,
+    0.31764707,
+    1
+   ],
+   "ambientColor": [
+    0.4117647,
+    0.3529412,
+    0.59607846,
+    1
+   ],
+   "skybox": {
+    "exposure": 0.61,
+    "tint": [
+     0.45882353,
+     0.5137255,
+     0.7882353,
+     1
+    ],
+    "cubemap": null,
+    "colorA": [
+     0.34117648,
+     0.34509805,
+     0.4509804,
+     1
+    ],
+    "colorB": [
+     0.09411765,
+     0.105882354,
+     0.1764706,
+     1
+    ]
+   },
+   "environmentPrefab": "EnvironmentPrefabs/DressForm",
+   "reflection": {
+    "intensity": 0.3,
+    "cubemap": "Assets/Resources/Cubemaps/threelight_reflection.exr"
+   },
+   "lights": [
+    {
+     "color": [
+      0.61960787,
+      0.50980395,
+      0.43137255,
+      1
+     ],
+     "intensity": 1.8,
+     "rotation": [
+      0.45749807,
+      0.22771324,
+      0.042762473,
+      0.8584949
+     ],
+     "type": 1,
+     "shadows": true
+    },
+    {
+     "color": [
+      0.7137255,
+      0.7019608,
+      0.5764706,
+      1
+     ],
+     "intensity": 0.5,
+     "rotation": [
+      0.85642916,
+      -0.16658196,
+      -0.24482861,
+      0.42289287
+     ],
+     "type": 1,
+     "shadows": false
+    }
+   ],
+   "teleportBoundsHalfWidth": 80,
+   "path": "Assets/Resources/Environments/DressForm/DressForm.asset"
+  },
+  {
+   "name": "Example",
+   "guid": "69123d08-4bab-446b-92e4-48707b2bf29a",
+   "description": "Example",
+   "fog": {
+    "enabled": false,
+    "color": [
+     0.16470589,
+     0.16470589,
+     0.20784314,
+     1
+    ],
+    "density": 0.0025
+   },
+   "clearColor": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "ambientColor": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "skybox": {
+    "exposure": 1,
+    "tint": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "cubemap": "Assets/Resources/Cubemaps/milkyway.psd",
+    "colorA": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "colorB": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "environmentPrefab": "EnvironmentPrefabs/AmbientDustDim",
+   "reflection": {
+    "intensity": 2,
+    "cubemap": "Assets/Resources/Cubemaps/milkyway_reflection.png"
+   },
+   "lights": [
+    {
+     "color": [
+      0.8602941,
+      0.45248324,
+      0.13916521,
+      1
+     ],
+     "intensity": 1.6,
+     "rotation": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "type": 1,
+     "shadows": true
+    },
+    {
+     "color": [
+      0,
+      0.34418726,
+      0.822,
+      1
+     ],
+     "intensity": 0.6,
+     "rotation": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "type": 1,
+     "shadows": false
+    }
+   ],
+   "teleportBoundsHalfWidth": 5,
+   "path": "Assets/Resources/X/Environments/Example/Example.asset"
+  },
+  {
+   "name": "Hot",
+   "guid": "a2c32b35-0fbb-4714-9e35-7150ce155d45",
+   "description": "Hot",
+   "fog": {
+    "enabled": true,
+    "color": [
+     0.8901961,
+     0.5058824,
+     0.28235295,
+     1
+    ],
+    "density": 0
+   },
+   "clearColor": [
+    1,
+    0.39215687,
+    0.19607843,
+    1
+   ],
+   "ambientColor": [
+    0.5019608,
+    0.5019608,
+    0.5019608,
+    1
+   ],
+   "skybox": {
+    "exposure": 2,
+    "tint": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "cubemap": null,
+    "colorA": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "colorB": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "environmentPrefab": "EnvironmentPrefabs/",
+   "reflection": {
+    "intensity": 1,
+    "cubemap": null
+   },
+   "lights": [],
+   "teleportBoundsHalfWidth": 1000,
+   "path": "Assets/Resources/Environments/Hot/Hot.asset"
+  },
+  {
+   "name": "Illustrative",
+   "guid": "e65cde1a-a177-4bfb-b93f-f673c99a32bc",
+   "description": "Illustrative",
+   "fog": {
+    "enabled": true,
+    "color": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "density": 0.0125
+   },
+   "clearColor": [
+    0.7019608,
+    0.7019608,
+    0.7019608,
+    1
+   ],
+   "ambientColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "skybox": {
+    "exposure": 0,
+    "tint": [
+     0.625,
+     0.625,
+     0.625,
+     1
+    ],
+    "cubemap": null,
+    "colorA": [
+     0.7647059,
+     0.7647059,
+     0.7647059,
+     1
+    ],
+    "colorB": [
+     0.62352943,
+     0.62352943,
+     0.62352943,
+     1
+    ]
+   },
+   "environmentPrefab": "EnvironmentPrefabs/AmbientDustDim",
+   "reflection": {
+    "intensity": 0,
+    "cubemap": null
+   },
+   "lights": [
+    {
+     "color": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "intensity": 0,
+     "rotation": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "type": 1,
+     "shadows": true
+    },
+    {
+     "color": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "intensity": 0,
+     "rotation": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "type": 1,
+     "shadows": false
+    }
+   ],
+   "teleportBoundsHalfWidth": 100,
+   "path": "Assets/Resources/Environments/Illustrative/Illustrative.asset"
+  },
+  {
+   "name": "NightSky",
+   "guid": "c504347a-c96d-4505-853b-87b484acff9a",
+   "description": "Night Sky",
+   "fog": {
+    "enabled": true,
+    "color": [
+     0.019607844,
+     0.011764706,
+     0.043137256,
+     1
+    ],
+    "density": 0.006
+   },
+   "clearColor": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "ambientColor": [
+    0.3019608,
+    0.3019608,
+    0.6039216,
+    1
+   ],
+   "skybox": {
+    "exposure": 1,
+    "tint": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "cubemap": "Assets/Resources/Cubemaps/nightsky.png",
+    "colorA": [
+     0.08235294,
+     0.047058824,
+     0.18431373,
+     1
+    ],
+    "colorB": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "environmentPrefab": "EnvironmentPrefabs/NightSky",
+   "reflection": {
+    "intensity": 3,
+    "cubemap": "Assets/Resources/Cubemaps/milkyway_reflection.png"
+   },
+   "lights": [
+    {
+     "color": [
+      0.68235296,
+      0.50980395,
+      0.61960787,
+      1
+     ],
+     "intensity": 1.5,
+     "rotation": [
+      0.5235287,
+      -0.12086611,
+      0.18972178,
+      0.8217754
+     ],
+     "type": 1,
+     "shadows": true
+    },
+    {
+     "color": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "intensity": 1,
+     "rotation": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "type": 1,
+     "shadows": false
+    }
+   ],
+   "teleportBoundsHalfWidth": 80,
+   "path": "Assets/Resources/Environments/NightSky/NightSky.asset"
+  },
+  {
+   "name": "NoLights",
+   "guid": "c92c9792-3f99-4bc3-af13-bf4ca96973e1",
+   "description": "No Lights",
+   "fog": {
+    "enabled": true,
+    "color": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "density": 0
+   },
+   "clearColor": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "ambientColor": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "skybox": {
+    "exposure": 1,
+    "tint": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "cubemap": "Assets/Resources/Cubemaps/nightsky.png",
+    "colorA": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "colorB": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "environmentPrefab": "EnvironmentPrefabs/",
+   "reflection": {
+    "intensity": 1,
+    "cubemap": "Assets/Resources/Cubemaps/nightsky.png"
+   },
+   "lights": [
+    {
+     "color": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "intensity": 1,
+     "rotation": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "type": 1,
+     "shadows": true
+    },
+    {
+     "color": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "intensity": 1,
+     "rotation": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "type": 1,
+     "shadows": false
+    }
+   ],
+   "teleportBoundsHalfWidth": 1000,
+   "path": "Assets/Resources/Environments/NoLights/NoLights.asset"
+  },
+  {
+   "name": "Pedestal",
+   "guid": "ab080511-e465-4a6d-8587-53bf495af68b",
+   "description": "Pedestal",
+   "fog": {
+    "enabled": true,
+    "color": [
+     0.17254902,
+     0.18039216,
+     0.24313726,
+     1
+    ],
+    "density": 0.007
+   },
+   "clearColor": [
+    0.21960784,
+    0.22745098,
+    0.31764707,
+    1
+   ],
+   "ambientColor": [
+    0.4117647,
+    0.3529412,
+    0.59607846,
+    1
+   ],
+   "skybox": {
+    "exposure": 0.61,
+    "tint": [
+     0.45882353,
+     0.5137255,
+     0.7882353,
+     1
+    ],
+    "cubemap": null,
+    "colorA": [
+     0.34117648,
+     0.34509805,
+     0.4509804,
+     1
+    ],
+    "colorB": [
+     0.09411765,
+     0.105882354,
+     0.1764706,
+     1
+    ]
+   },
+   "environmentPrefab": "EnvironmentPrefabs/Pedestal",
+   "reflection": {
+    "intensity": 1,
+    "cubemap": "Assets/Resources/Cubemaps/threelight_reflection.exr"
+   },
+   "lights": [
+    {
+     "color": [
+      0.61960787,
+      0.50980395,
+      0.43137255,
+      1
+     ],
+     "intensity": 1.8,
+     "rotation": [
+      0.45749807,
+      0.22771324,
+      0.042762473,
+      0.8584949
+     ],
+     "type": 1,
+     "shadows": true
+    },
+    {
+     "color": [
+      0.7137255,
+      0.7019608,
+      0.5764706,
+      1
+     ],
+     "intensity": 0.5,
+     "rotation": [
+      0.85642916,
+      -0.16658196,
+      -0.24482861,
+      0.42289287
+     ],
+     "type": 1,
+     "shadows": false
+    }
+   ],
+   "teleportBoundsHalfWidth": 80,
+   "path": "Assets/Resources/Environments/Pedestal/Pedestal.asset"
+  },
+  {
+   "name": "PinkLemonade",
+   "guid": "36e65e4f-17d7-41ef-834a-e525db0b9888",
+   "description": "Pink Lemonade",
+   "fog": {
+    "enabled": true,
+    "color": [
+     1,
+     0.5514706,
+     0.9319472,
+     1
+    ],
+    "density": 0.025
+   },
+   "clearColor": [
+    0.827451,
+    0.36862746,
+    0.34117648,
+    1
+   ],
+   "ambientColor": [
+    1,
+    0.9019608,
+    0.85490197,
+    1
+   ],
+   "skybox": {
+    "exposure": 1,
+    "tint": [
+     0.827451,
+     0.36862746,
+     0.34117648,
+     1
+    ],
+    "cubemap": null,
+    "colorA": [
+     1,
+     0.88235295,
+     0.65882355,
+     1
+    ],
+    "colorB": [
+     0.85882354,
+     0.29411766,
+     0.3647059,
+     1
+    ]
+   },
+   "environmentPrefab": "EnvironmentPrefabs/AmbientDustDim",
+   "reflection": {
+    "intensity": 0,
+    "cubemap": "Assets/Resources/Cubemaps/gradientblue.png"
+   },
+   "lights": [
+    {
+     "color": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "intensity": 0,
+     "rotation": [
+      -0.57735026,
+      -0.57735026,
+      -0.57735026,
+      0
+     ],
+     "type": 1,
+     "shadows": true
+    },
+    {
+     "color": [
+      1,
+      0.56078434,
+      0.6313726,
+      1
+     ],
+     "intensity": 0.5,
+     "rotation": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "type": 1,
+     "shadows": false
+    }
+   ],
+   "teleportBoundsHalfWidth": 80,
+   "path": "Assets/Resources/Environments/PinkLemonade/PinkLemonade.asset"
+  },
+  {
+   "name": "Pistachio",
+   "guid": "a9bc2bc8-6d86-4cda-82a9-283e0f3977ac",
+   "description": "Pistachio",
+   "fog": {
+    "enabled": true,
+    "color": [
+     0.2784314,
+     0.5686275,
+     0.45882353,
+     1
+    ],
+    "density": 0.015
+   },
+   "clearColor": [
+    0.9558824,
+    0.6708847,
+    0.51308393,
+    1
+   ],
+   "ambientColor": [
+    0.610186,
+    0.83823526,
+    0.75194633,
+    1
+   ],
+   "skybox": {
+    "exposure": 1,
+    "tint": [
+     0.797,
+     0.616,
+     0.755,
+     1
+    ],
+    "cubemap": null,
+    "colorA": [
+     1,
+     0.5176471,
+     0.3529412,
+     1
+    ],
+    "colorB": [
+     0.45882353,
+     0.78039217,
+     0.5529412,
+     1
+    ]
+   },
+   "environmentPrefab": "EnvironmentPrefabs/AmbientDustDim",
+   "reflection": {
+    "intensity": 0.3,
+    "cubemap": "Assets/Resources/Cubemaps/gradientblue.png"
+   },
+   "lights": [
+    {
+     "color": [
+      0.41963667,
+      0.4852941,
+      0.34256053,
+      1
+     ],
+     "intensity": 0.5,
+     "rotation": [
+      0.57735026,
+      -0.57735026,
+      0.5773503,
+      0
+     ],
+     "type": 1,
+     "shadows": true
+    },
+    {
+     "color": [
+      0.97794116,
+      0.506417,
+      0.43863538,
+      1
+     ],
+     "intensity": 1,
+     "rotation": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "type": 1,
+     "shadows": false
+    }
+   ],
+   "teleportBoundsHalfWidth": 50,
+   "path": "Assets/Resources/Environments/Pistachio/Pistachio.asset"
+  },
+  {
+   "name": "Snowman",
+   "guid": "ab080511-e565-4a6d-8587-53bf495af68b",
+   "description": "Snowman",
+   "fog": {
+    "enabled": true,
+    "color": [
+     0.6509804,
+     0.7254902,
+     0.8745098,
+     1
+    ],
+    "density": 0.005
+   },
+   "clearColor": [
+    0.6509804,
+    0.7019608,
+    0.87058824,
+    1
+   ],
+   "ambientColor": [
+    0.7294118,
+    0.7294118,
+    0.7294118,
+    1
+   ],
+   "skybox": {
+    "exposure": 0.95,
+    "tint": [
+     0.75686276,
+     0.81960785,
+     1,
+     1
+    ],
+    "cubemap": "Assets/Resources/Cubemaps/snowysky.png",
+    "colorA": [
+     0.4627451,
+     0.5647059,
+     0.7058824,
+     1
+    ],
+    "colorB": [
+     0.7607843,
+     0.8156863,
+     0.972549,
+     1
+    ]
+   },
+   "environmentPrefab": "EnvironmentPrefabs/Snowman",
+   "reflection": {
+    "intensity": 0.3,
+    "cubemap": "Assets/Resources/Cubemaps/threelight_reflection.exr"
+   },
+   "lights": [
+    {
+     "color": [
+      0.5137255,
+      0.49803922,
+      0.7372549,
+      1
+     ],
+     "intensity": 0.47,
+     "rotation": [
+      -0.26892626,
+      0.4869114,
+      -0.5073124,
+      -0.6582021
+     ],
+     "type": 1,
+     "shadows": true
+    },
+    {
+     "color": [
+      0.5137255,
+      0.61960787,
+      0.8235294,
+      1
+     ],
+     "intensity": 0.8,
+     "rotation": [
+      0.8002733,
+      -0.4067651,
+      0.3911199,
+      0.20280555
+     ],
+     "type": 1,
+     "shadows": false
+    }
+   ],
+   "teleportBoundsHalfWidth": 80,
+   "path": "Assets/Resources/Environments/Snowman/Snowman.asset"
+  },
+  {
+   "name": "Space",
+   "guid": "96cf6f36-47b6-44f4-bdbf-63be2ddac909",
+   "description": "Space",
+   "fog": {
+    "enabled": true,
+    "color": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "density": 0
+   },
+   "clearColor": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "ambientColor": [
+    0.22745098,
+    0.20784314,
+    0.36078432,
+    1
+   ],
+   "skybox": {
+    "exposure": 1,
+    "tint": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "cubemap": "Assets/Resources/Cubemaps/milkyway_PNG.png",
+    "colorA": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "colorB": [
+     0.12156863,
+     0.03529412,
+     0.17254902,
+     1
+    ]
+   },
+   "environmentPrefab": "EnvironmentPrefabs/Space",
+   "reflection": {
+    "intensity": 3,
+    "cubemap": "Assets/Resources/Cubemaps/milkyway_reflection.png"
+   },
+   "lights": [
+    {
+     "color": [
+      0.68235296,
+      0.50980395,
+      0.50980395,
+      1
+     ],
+     "intensity": 1.7,
+     "rotation": [
+      0.36004215,
+      0.19662818,
+      0.3033718,
+      0.86004215
+     ],
+     "type": 1,
+     "shadows": true
+    },
+    {
+     "color": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "intensity": 1,
+     "rotation": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "type": 1,
+     "shadows": false
+    }
+   ],
+   "teleportBoundsHalfWidth": 20,
+   "path": "Assets/Resources/Environments/Space/Space.asset"
+  },
+  {
+   "name": "Standard",
+   "guid": "ab080599-e465-4a6d-8587-43bf495af68b",
+   "description": "Standard",
+   "fog": {
+    "enabled": true,
+    "color": [
+     0.16470589,
+     0.16470589,
+     0.20784314,
+     1
+    ],
+    "density": 0.0025
+   },
+   "clearColor": [
+    0.15686275,
+    0.15686275,
+    0.20392157,
+    1
+   ],
+   "ambientColor": [
+    0.39215687,
+    0.39215687,
+    0.39215687,
+    1
+   ],
+   "skybox": {
+    "exposure": 0.9,
+    "tint": [
+     0.23529412,
+     0.2509804,
+     0.3529412,
+     1
+    ],
+    "cubemap": null,
+    "colorA": [
+     0.27450982,
+     0.27450982,
+     0.31764707,
+     1
+    ],
+    "colorB": [
+     0.03529412,
+     0.03529412,
+     0.08627451,
+     1
+    ]
+   },
+   "environmentPrefab": "EnvironmentPrefabs/Standard",
+   "reflection": {
+    "intensity": 0.3,
+    "cubemap": "Assets/Resources/Cubemaps/threelight_reflection.exr"
+   },
+   "lights": [
+    {
+     "color": [
+      0.4862745,
+      0.50980395,
+      0.61960787,
+      1
+     ],
+     "intensity": 1.6,
+     "rotation": [
+      0.48718503,
+      -0.11247552,
+      0.19481331,
+      0.8438292
+     ],
+     "type": 1,
+     "shadows": true
+    },
+    {
+     "color": [
+      0.7137255,
+      0.7019608,
+      0.5764706,
+      1
+     ],
+     "intensity": 0.6,
+     "rotation": [
+      0.8830222,
+      -0.3213938,
+      0.11697773,
+      0.3213938
+     ],
+     "type": 1,
+     "shadows": false
+    }
+   ],
+   "teleportBoundsHalfWidth": 80,
+   "path": "Assets/Resources/Environments/Standard/Standard.asset"
+  },
+  {
+   "name": "White",
+   "guid": "9b89b0a4-c41e-4b78-82a1-22f10a238357",
+   "description": "White",
+   "fog": {
+    "enabled": true,
+    "color": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "density": 0
+   },
+   "clearColor": [
+    0.78431374,
+    0.78431374,
+    0.78431374,
+    1
+   ],
+   "ambientColor": [
+    0.39215687,
+    0.39215687,
+    0.39215687,
+    1
+   ],
+   "skybox": {
+    "exposure": 1,
+    "tint": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "cubemap": null,
+    "colorA": [
+     0.78431374,
+     0.78431374,
+     0.78431374,
+     1
+    ],
+    "colorB": [
+     0.78431374,
+     0.78431374,
+     0.78431374,
+     1
+    ]
+   },
+   "environmentPrefab": "EnvironmentPrefabs/AmbientGrid",
+   "reflection": {
+    "intensity": 0.4,
+    "cubemap": "Assets/Resources/Cubemaps/threelight_reflection.exr"
+   },
+   "lights": [
+    {
+     "color": [
+      0.4862745,
+      0.50980395,
+      0.61960787,
+      1
+     ],
+     "intensity": 1.6,
+     "rotation": [
+      0.48718503,
+      -0.11247552,
+      0.19481331,
+      0.8438292
+     ],
+     "type": 1,
+     "shadows": true
+    },
+    {
+     "color": [
+      0.7137255,
+      0.7019608,
+      0.5764706,
+      1
+     ],
+     "intensity": 0.6,
+     "rotation": [
+      0.8830222,
+      -0.3213938,
+      0.11697773,
+      0.3213938
+     ],
+     "type": 1,
+     "shadows": false
+    }
+   ],
+   "teleportBoundsHalfWidth": 100,
+   "path": "Assets/Resources/Environments/White/White.asset"
+  }
+ ]
+}

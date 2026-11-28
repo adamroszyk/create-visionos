@@ -1,0 +1,625 @@
+[
+ {
+  "id": "BRG-03",
+  "status": "Done",
+  "wave": 1,
+  "by": "C1",
+  "note": ""
+ },
+ {
+  "id": "BRG-04",
+  "status": "Done",
+  "wave": 1,
+  "by": "C1",
+  "note": ""
+ },
+ {
+  "id": "BRG-13",
+  "status": "Done",
+  "wave": 1,
+  "by": "C1",
+  "note": ""
+ },
+ {
+  "id": "BRG-15",
+  "status": "Done",
+  "wave": 1,
+  "by": "C1",
+  "note": ""
+ },
+ {
+  "id": "BRG-16",
+  "status": "Done",
+  "wave": 1,
+  "by": "C1",
+  "note": ""
+ },
+ {
+  "id": "BRG-17",
+  "status": "Done",
+  "wave": 1,
+  "by": "C1",
+  "note": ""
+ },
+ {
+  "id": "BRR-34",
+  "status": "Done",
+  "wave": 1,
+  "by": "C1",
+  "note": ""
+ },
+ {
+  "id": "BRR-36",
+  "status": "Done",
+  "wave": 1,
+  "by": "C1",
+  "note": ""
+ },
+ {
+  "id": "PAN-07",
+  "status": "Done",
+  "wave": 1,
+  "by": "C1",
+  "note": ""
+ },
+ {
+  "id": "PAN-15",
+  "status": "Done",
+  "wave": 1,
+  "by": "C1",
+  "note": ""
+ },
+ {
+  "id": "PAN-31",
+  "status": "Done",
+  "wave": 1,
+  "by": "C1",
+  "note": ""
+ },
+ {
+  "id": "PAN-32",
+  "status": "Done",
+  "wave": 1,
+  "by": "C1",
+  "note": ""
+ },
+ {
+  "id": "PAN-33",
+  "status": "Done",
+  "wave": 1,
+  "by": "C1",
+  "note": ""
+ },
+ {
+  "id": "PAN-34",
+  "status": "Done",
+  "wave": 1,
+  "by": "C1",
+  "note": ""
+ },
+ {
+  "id": "PAN-39",
+  "status": "Done",
+  "wave": 1,
+  "by": "C1",
+  "note": ""
+ },
+ {
+  "id": "TIN-12",
+  "status": "Done",
+  "wave": 1,
+  "by": "C1",
+  "note": ""
+ },
+ {
+  "id": "PNL-45",
+  "status": "Done",
+  "wave": 1,
+  "by": "C1",
+  "note": ""
+ },
+ {
+  "id": "ENV-65",
+  "status": "Done",
+  "wave": 1,
+  "by": "C1",
+  "note": ""
+ },
+ {
+  "id": "PAN-36",
+  "status": "Partial",
+  "wave": 1,
+  "by": "C1",
+  "note": "SwiftUI paging only; the spatial brush book is not built"
+ },
+ {
+  "id": "PAN-30",
+  "status": "Partial",
+  "wave": 1,
+  "by": "C1",
+  "note": "SwiftUI stand-in only (no spatial book, tool reset, preview/audio/glow reset or in-hand size control)"
+ },
+ {
+  "id": "PAN-38",
+  "status": "Partial",
+  "wave": 1,
+  "by": "C1",
+  "note": "SwiftUI stand-in only (no spatial book, tool reset, preview/audio/glow reset or in-hand size control)"
+ },
+ {
+  "id": "PAN-40",
+  "status": "Partial",
+  "wave": 1,
+  "by": "C1",
+  "note": "SwiftUI stand-in only (no spatial book, tool reset, preview/audio/glow reset or in-hand size control)"
+ },
+ {
+  "id": "BRG-01",
+  "status": "Partial",
+  "wave": 1,
+  "by": "C1",
+  "note": "SwiftUI stand-in only (no spatial book, tool reset, preview/audio/glow reset or in-hand size control)"
+ },
+ {
+  "id": "BRR-01",
+  "status": "Done",
+  "wave": 1,
+  "by": "R1",
+  "note": "verified on the Mac GPU and the simulator, not yet on the headset"
+ },
+ {
+  "id": "BRR-02",
+  "status": "Done",
+  "wave": 1,
+  "by": "R1",
+  "note": "verified on the Mac GPU and the simulator, not yet on the headset"
+ },
+ {
+  "id": "BRR-03",
+  "status": "Done",
+  "wave": 1,
+  "by": "R1",
+  "note": "verified on the Mac GPU and the simulator, not yet on the headset"
+ },
+ {
+  "id": "BRR-04",
+  "status": "Done",
+  "wave": 1,
+  "by": "R1",
+  "note": "verified on the Mac GPU and the simulator, not yet on the headset"
+ },
+ {
+  "id": "BRR-05",
+  "status": "Done",
+  "wave": 1,
+  "by": "R1",
+  "note": "verified on the Mac GPU and the simulator, not yet on the headset"
+ },
+ {
+  "id": "BRR-06",
+  "status": "Done",
+  "wave": 1,
+  "by": "R1",
+  "note": "verified on the Mac GPU and the simulator, not yet on the headset"
+ },
+ {
+  "id": "BRR-12",
+  "status": "Done",
+  "wave": 1,
+  "by": "R1",
+  "note": "verified on the Mac GPU and the simulator, not yet on the headset"
+ },
+ {
+  "id": "RPL-31",
+  "status": "Done",
+  "wave": 1,
+  "by": "R1",
+  "note": "verified on the Mac GPU and the simulator, not yet on the headset"
+ },
+ {
+  "id": "RPL-50",
+  "status": "Done",
+  "wave": 1,
+  "by": "R1",
+  "note": "verified on the Mac GPU and the simulator, not yet on the headset"
+ },
+ {
+  "id": "BRR-30",
+  "status": "Partial",
+  "wave": 1,
+  "by": "R1",
+  "note": "wrap, filter, anisotropy and mips done; height-to-normal, tiling and size caps not"
+ },
+ {
+  "id": "RPL-10",
+  "status": "Partial",
+  "wave": 1,
+  "by": "R1",
+  "note": "cutout uses discard (alpha-to-coverage waits for MSAA); some blend presets still missing"
+ },
+ {
+  "id": "RPL-11",
+  "status": "Partial",
+  "wave": 1,
+  "by": "R1",
+  "note": "cutout uses discard (alpha-to-coverage waits for MSAA); some blend presets still missing"
+ },
+ {
+  "id": "BRG-22",
+  "status": "Done",
+  "wave": 1,
+  "by": "K1",
+  "note": "pointer angle and yaw flip, keeper rule, sketch-clock timestamps, one pinch threshold source; headset tuning pending"
+ },
+ {
+  "id": "BRG-23",
+  "status": "Done",
+  "wave": 1,
+  "by": "K1",
+  "note": "pointer angle and yaw flip, keeper rule, sketch-clock timestamps, one pinch threshold source; headset tuning pending"
+ },
+ {
+  "id": "BRG-24",
+  "status": "Done",
+  "wave": 1,
+  "by": "K1",
+  "note": "pointer angle and yaw flip, keeper rule, sketch-clock timestamps, one pinch threshold source; headset tuning pending"
+ },
+ {
+  "id": "BRG-25",
+  "status": "Done",
+  "wave": 1,
+  "by": "K1",
+  "note": "pointer angle and yaw flip, keeper rule, sketch-clock timestamps, one pinch threshold source; headset tuning pending"
+ },
+ {
+  "id": "BRG-29",
+  "status": "Done",
+  "wave": 1,
+  "by": "K1",
+  "note": "pointer angle and yaw flip, keeper rule, sketch-clock timestamps, one pinch threshold source; headset tuning pending"
+ },
+ {
+  "id": "TIN-02",
+  "status": "Done",
+  "wave": 1,
+  "by": "K1",
+  "note": "pointer angle and yaw flip, keeper rule, sketch-clock timestamps, one pinch threshold source; headset tuning pending"
+ },
+ {
+  "id": "TIN-06",
+  "status": "Done",
+  "wave": 1,
+  "by": "K1",
+  "note": "pointer angle and yaw flip, keeper rule, sketch-clock timestamps, one pinch threshold source; headset tuning pending"
+ },
+ {
+  "id": "TIN-15",
+  "status": "Done",
+  "wave": 1,
+  "by": "K1",
+  "note": "pointer angle and yaw flip, keeper rule, sketch-clock timestamps, one pinch threshold source; headset tuning pending"
+ },
+ {
+  "id": "GUF-31",
+  "status": "Partial",
+  "wave": 1,
+  "by": "K1",
+  "note": "paging action and logic done; the palette is still not rendered"
+ },
+ {
+  "id": "TIN-08",
+  "status": "Partial",
+  "wave": 1,
+  "by": "K1",
+  "note": "pre-roll wired (default off), pressure plumbed (constant by default), pointer angle setting without UI"
+ },
+ {
+  "id": "BRG-19",
+  "status": "Partial",
+  "wave": 1,
+  "by": "K1",
+  "note": "pre-roll wired (default off), pressure plumbed (constant by default), pointer angle setting without UI"
+ },
+ {
+  "id": "TIN-10",
+  "status": "Partial",
+  "wave": 1,
+  "by": "K1",
+  "note": "pre-roll wired (default off), pressure plumbed (constant by default), pointer angle setting without UI"
+ },
+ {
+  "id": "BRG-30",
+  "status": "Partial",
+  "wave": 1,
+  "by": "K1",
+  "note": "pre-roll wired (default off), pressure plumbed (constant by default), pointer angle setting without UI"
+ },
+ {
+  "id": "TIN-07",
+  "status": "Partial",
+  "wave": 1,
+  "by": "K1",
+  "note": "pre-roll wired (default off), pressure plumbed (constant by default), pointer angle setting without UI"
+ },
+ {
+  "id": "GUF-54",
+  "status": "Done",
+  "wave": 1,
+  "by": "coordinator",
+  "note": "docs now describe painting and the picker"
+ },
+ {
+  "id": "BRG-07",
+  "status": "Done",
+  "wave": 2,
+  "by": "V1",
+  "note": "verified on the Mac GPU and the simulator, not yet on the headset"
+ },
+ {
+  "id": "BRG-09",
+  "status": "Done",
+  "wave": 2,
+  "by": "V1",
+  "note": "verified on the Mac GPU and the simulator, not yet on the headset"
+ },
+ {
+  "id": "BRG-08",
+  "status": "Partial",
+  "wave": 2,
+  "by": "V1",
+  "note": "brush-colour ring and dot done; no glow tint, outline or pointer mesh"
+ },
+ {
+  "id": "BRR-14",
+  "status": "Done",
+  "wave": 2,
+  "by": "R2",
+  "note": "verified on the Mac GPU and the simulator, not yet on the headset"
+ },
+ {
+  "id": "BRR-15",
+  "status": "Done",
+  "wave": 2,
+  "by": "R2",
+  "note": "verified on the Mac GPU and the simulator, not yet on the headset"
+ },
+ {
+  "id": "BRR-16",
+  "status": "Done",
+  "wave": 2,
+  "by": "R2",
+  "note": "verified on the Mac GPU and the simulator, not yet on the headset"
+ },
+ {
+  "id": "BRR-19",
+  "status": "Done",
+  "wave": 2,
+  "by": "R2",
+  "note": "verified on the Mac GPU and the simulator, not yet on the headset"
+ },
+ {
+  "id": "RPL-02",
+  "status": "Done",
+  "wave": 2,
+  "by": "R2",
+  "note": "verified on the Mac GPU and the simulator, not yet on the headset"
+ },
+ {
+  "id": "BRR-17",
+  "status": "Done",
+  "wave": 3,
+  "by": "audio",
+  "note": "particle drift/jitter/twinkle plus the audio branches of Embers, Snow, Stars, Dots"
+ },
+ {
+  "id": "BRR-18",
+  "status": "Done",
+  "wave": 3,
+  "by": "ribbons",
+  "note": "noise library: 2D simplex + curl in PlumeBrushCommon.h (the only variant any brush shader calls)"
+ },
+ {
+  "id": "RPL-03",
+  "status": "Done",
+  "wave": 2,
+  "by": "B1",
+  "note": "verified on the Mac GPU and the simulator, not yet on the headset; GPU cost on the M2 headset unmeasured"
+ },
+ {
+  "id": "RPL-04",
+  "status": "Partial",
+  "wave": 2,
+  "by": "B1",
+  "note": "bloom scale per immersion done; no transition blend, no .screen bloom space, glow depth for halos not done (halos are invisible in passthrough until RPL-08)"
+ },
+ {
+  "id": "RPL-05",
+  "status": "Partial",
+  "wave": 2,
+  "by": "B1",
+  "note": "bloom scale per immersion done; no transition blend, no .screen bloom space, glow depth for halos not done (halos are invisible in passthrough until RPL-08)"
+ },
+ {
+  "id": "RPL-07",
+  "status": "Partial",
+  "wave": 2,
+  "by": "B1",
+  "note": "bloom scale per immersion done; no transition blend, no .screen bloom space, glow depth for halos not done (halos are invisible in passthrough until RPL-08)"
+ },
+ {
+  "id": "SAV-29",
+  "status": "Done",
+  "wave": 2,
+  "by": "S1",
+  "note": "loaded sketches are in the editable model; sketch clock continues after a loaded sketch"
+ },
+ {
+  "id": "SAV-32",
+  "status": "Done",
+  "wave": 2,
+  "by": "S1",
+  "note": "loaded sketches are in the editable model; sketch clock continues after a loaded sketch"
+ },
+ {
+  "id": "SAV-28",
+  "status": "Partial",
+  "wave": 2,
+  "by": "S1",
+  "note": "new canvas resets document, renderer and clocks; lights/environment/groups reset not applicable yet"
+ },
+ {
+  "id": "BRR-07",
+  "status": "Done",
+  "wave": 3,
+  "by": "diffuse",
+  "note": "Lambert for the Diffuse family (DiffuseDoubleSided/SingleSided/Opaque*, FlatLit) with the two scene lights, fog, double-sided flip"
+ },
+ {
+  "id": "BRR-08",
+  "status": "Done",
+  "wave": 3,
+  "by": "lighting",
+  "note": "StandardSpecular (Disney diffuse, GGX, Smith, Schlick, gamma-space) for StandardDoubleSided/SingleSided; reflection probe replaced by an ambient sky gradient"
+ },
+ {
+  "id": "BRR-09",
+  "status": "Done",
+  "wave": 3,
+  "by": "lighting",
+  "note": "normal maps: the 33 shipped height PNGs are converted at load per their Unity .meta (convertToNormalMap, heightScale); 3 authored normals sampled as is"
+ },
+ {
+  "id": "BRR-10",
+  "status": "Done",
+  "wave": 3,
+  "by": "lighting",
+  "note": "double-sided normal flip on back faces (Standard, Diffuse)"
+ },
+ {
+  "id": "BRR-11",
+  "status": "Done",
+  "wave": 3,
+  "by": "diffuse",
+  "note": "Cull Back on exactly the single-sided passes (winding verified against Unity: ShaderProgramTests)"
+ },
+ {
+  "id": "BRR-20",
+  "status": "Done",
+  "wave": 3,
+  "by": "diffuse",
+  "note": "width pinch from the uv1 offset: DoubleTaperedMarker, DoubleTaperedFlat, Electricity"
+ },
+ {
+  "id": "BRR-21",
+  "status": "Done",
+  "wave": 3,
+  "by": "ribbons",
+  "note": "Electricity: 3 passes of curl-noise displacement with width envelope"
+ },
+ {
+  "id": "BRR-22",
+  "status": "Done",
+  "wave": 3,
+  "by": "surface",
+  "note": "Toon and TubeToonInverted: fill + inverted-hull outline pass, _OutlineMax clamp"
+ },
+ {
+  "id": "BRR-23",
+  "status": "Done",
+  "wave": 3,
+  "by": "surface",
+  "note": "Disco, LightWire (plus Faceted); Petal is a plain StandardSpecular fragment upstream"
+ },
+ {
+  "id": "BRR-24",
+  "status": "Done",
+  "wave": 3,
+  "by": "surface",
+  "note": "Hypercolor: texture-red-driven shimmer, normal map, spec, audio"
+ },
+ {
+  "id": "BRR-25",
+  "status": "Done",
+  "wave": 3,
+  "by": "surface",
+  "note": "WigglyGraphite: 12 fps flip-book, scroll jitter, audio frame"
+ },
+ {
+  "id": "BRR-26",
+  "status": "Done",
+  "wave": 3,
+  "by": "audio",
+  "note": "Rainbow, ChromaticWave, Waveform, WaveformFFT, WaveformTube, NeonPulse, Streamers, Fire, Comet, Plasma"
+ },
+ {
+  "id": "BRR-27",
+  "status": "Done",
+  "wave": 3,
+  "by": "ribbons",
+  "note": "HyperGrid, DanceFloor: lifetime-quad quantisation and audio drop"
+ },
+ {
+  "id": "BRR-28",
+  "status": "Done",
+  "wave": 3,
+  "by": "surface",
+  "note": "DiamondHull thin-film interference (cos from |n.v|, judgment call noted in the shader)"
+ },
+ {
+  "id": "BRR-29",
+  "status": "Done",
+  "wave": 3,
+  "by": "diffuse",
+  "note": "hull brushes: MatteHull Lambert, UnlitHull unlit, ShinyHull Standard"
+ },
+ {
+  "id": "BRR-37",
+  "status": "Done",
+  "wave": 3,
+  "by": "audio",
+  "note": "audio branches of all brush shaders that have one; SyntheticAudioFeed drives them (no microphone feed yet)"
+ },
+ {
+  "id": "BRR-39",
+  "status": "Done",
+  "wave": 3,
+  "by": "diffuse",
+  "note": "fog in Unlit, CelVinyl, Toon, Standard, Diffuse fragments (tbApplyFog; off unless an environment sets fog)"
+ },
+ {
+  "id": "RPL-12",
+  "status": "Done",
+  "wave": 3,
+  "by": "diffuse",
+  "note": "per-pass face culling from the upstream shader state"
+ },
+ {
+  "id": "RPL-23",
+  "status": "Partial",
+  "wave": 3,
+  "by": "lighting",
+  "note": "two directional lights + ambient reach brush shading (Standard rig); no shadows, no reflection cube"
+ },
+ {
+  "id": "ENV-01",
+  "status": "Partial",
+  "wave": 3,
+  "by": "lighting",
+  "note": "SceneLighting(environment:) from a preset; RenderCommand.setLighting; no shadows"
+ },
+ {
+  "id": "ENV-02",
+  "status": "Partial",
+  "wave": 3,
+  "by": "lighting",
+  "note": "flat ambient colour from the preset reaches the shaders"
+ },
+ {
+  "id": "ENV-03",
+  "status": "Done",
+  "wave": 3,
+  "by": "lighting",
+  "note": "SceneLighting.passthrough: the Standard rig without fog, the default over passthrough"
+ }
+]

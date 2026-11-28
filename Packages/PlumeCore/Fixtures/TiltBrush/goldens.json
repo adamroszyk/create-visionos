@@ -1,0 +1,2158 @@
+[
+ {
+  "file": "Bristles.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "866b0539f462f4e03d568407ddfecc539c4776c8",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "79168f10-6961-464a-8be1-57ed364c5600"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 1.0499999523162842,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Bubbles.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "9218f460cab9b73126ece4c4fee4d3a7a13efed3",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "89d104cd-d012-426b-b5b3-bbaee63ac43c"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.11250000447034836,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Chromatic.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "ad3662999d2ddee32613c25e0f9c1bcef13529bc",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "0f0ff7b2-a677-45eb-a7d6-0cd7206f4816"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.20000000298023224,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Disco.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "2c6fe740adc5c1c249ec976896d4854da992db03",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "4391aaaa-df73-4396-9e33-31e4e4930b27"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.25999999046325684,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Dots.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "1e0a9741024d3a302616fdf3bcb632e7c7fba319",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "6a1cf9f9-032c-45ec-9b1d-a6680bee30f7"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.6000000238418579,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Duct.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "19b514859a4d62b581c5209068032143c35aadc3",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "3ca16e2f-bdcd-4da2-8631-dcef342f40f1"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.6499999761581421,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Electricity.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "259c9a3943f40f3d54753b585dde7a126cd6bc04",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "f6e85de3-6dcc-4e7f-87fd-cee8c3d25d51"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.03500000014901161,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Embers.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "c1e4df4dc7a7350afd3eb3ea39d89d6b8ae314ce",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "02ffb866-7fb2-4d15-b761-1012cefb1360"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.05000000074505806,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Fire.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "cbcd87756f5aa67665ca9399362134074cd1156d",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "cb92b597-94ca-4255-b017-0e3f42f12f9e"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 1.0499999523162842,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Flat.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "ff98fc3d3091e29915b0c0e81fa561c51ea55e04",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "280c0a7a-aad8-416c-a7d2-df63d129ca70"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 1.5125000476837158,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Highlighter.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "445c6c67ea3de95670ab0e294f8251703412e1c1",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "cf019139-d41c-4eb0-a1d0-5cf54b0a42f3"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.26249998807907104,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Hypercolor.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "9f2804272272f4cbd02b32bffedf4f4fbee3fa4d",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "e8ef32b1-baa8-460a-9c2c-9cf8506794f5"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.550000011920929,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Hypergrid.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47388,
+  "sketchSha1": "e43ecd8765a19b4bdea5d53498fded15c8d549b3",
+  "numStrokes": 68,
+  "totalControlPoints": 1234,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 56
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 143815,
+  "brushIndex": [
+   "6a1cf9f9-032c-45ec-9b6e-a6680bee32e9"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.15000000596046448,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Ink.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "9ead7a6ac2ee5ab5b7c956a7000df5e98cc79ca1",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "c0012095-3ffd-4040-8ee1-fc180d346eaa"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.5249999761581421,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Light.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "da6fb78c2a69d4d0a314670cd177b4a4fa8e2958",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "2241cd32-8ba2-48a5-9ee7-2caef7e9ed62"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.125,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "LightWire.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "d2ec529c63cde589bcca79289845fb2f11f4d529",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "4391aaaa-df81-4396-9e33-31e4e4930b27"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.06000000238418579,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Marker.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "af5fdc05f7729aaeefb1596dd2aa4fab300122a9",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "429ed64a-4e97-4466-84d3-145a861ef684"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 1.524999976158142,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "NeonPulse.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "5d43abf9c0d8c820c7bb97418923aa9be2728d51",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.08750000596046448,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "NeonPulseDense.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 755476,
+  "sketchSha1": "9d6da204a14839041bad3a00db116ee79cce54a8",
+  "numStrokes": 1072,
+  "totalControlPoints": 19696,
+  "maskHistogram": {
+   "0x1/0x3": 192,
+   "0x3/0x3": 880
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 270834,
+  "brushIndex": [
+   "b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "Authors",
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.08750000596046448,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.414938449859619,
+    10.101761817932129,
+    2.5057013034820557
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "NeonPulseMed.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 141668,
+  "sketchSha1": "eb5829980c559b2c8a02d03fdbed7824ac70fa12",
+  "numStrokes": 201,
+  "totalControlPoints": 3693,
+  "maskHistogram": {
+   "0x1/0x3": 36,
+   "0x3/0x3": 165
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 224431,
+  "brushIndex": [
+   "b2ffef01-eaaa-4ab5-aa64-95a2c4f5dbc6"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "Authors",
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.08750000596046448,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.414938449859619,
+    10.101761817932129,
+    2.5057013034820557
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "OilPaint.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "4e0cf618d4155b3973948f5c1d6e3f7f49fa6a67",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "c515dad7-4393-4681-81ad-162ef052241b"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.7749999761581421,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Paper.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "975829c37413aa17433914cdc7a64d277e9ad7e0",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "759f1ebd-20cd-4720-8d41-234e0da63716"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.7749999761581421,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Rainbow.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "9f2804272272f4cbd02b32bffedf4f4fbee3fa4d",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "ad1ad437-76e2-450d-a23a-e17f8310b960"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.550000011920929,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Simple.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 1304,
+  "sketchSha1": "eab56581d8b4c1ab90ed5985fc1ca9333bcedea5",
+  "numStrokes": 3,
+  "totalControlPoints": 32,
+  "maskHistogram": {
+   "0x3/0x3": 3
+  },
+  "firstTimestamp": 116100,
+  "lastTimestamp": 124511,
+  "brushIndex": [
+   "2241cd32-8ba2-48a5-9ee7-2caef7e9ed62"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.23461095988750458,
+    0.07502727210521698,
+    0.037769392132759094,
+    1.0
+   ],
+   "size": 0.20000000298023224,
+   "smask": 3,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 7,
+   "p0": [
+    0.30545079708099365,
+    3.443413257598877,
+    0.023214276880025864
+   ],
+   "pressure0": 0.034690797328948975
+  }
+ },
+ {
+  "file": "Smoke.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "9eaf6b927cf28657905682b9725406af4b07bf2a",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "70d79cca-b159-4f35-990c-f02193947fe8"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 1.5,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Snow.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 46688,
+  "sketchSha1": "55008ca1505096fb0853cb072b56d9f906d31004",
+  "numStrokes": 66,
+  "totalControlPoints": 1217,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 54
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "d902ed8b-d0d1-476c-a8de-878a79e3a34c"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.08750000596046448,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "SoftHighlighter.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "50c6a2ac573e73f9d026115a774b2914ad55fc9b",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "accb32f5-4509-454f-93f8-1df3fd31df1b"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 1.0125000476837158,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Splatter.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "cf45625220a47dd5b69dd448e99f83e788e3cb62",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "7a1c8107-50c5-4b70-9a39-421576d6617e"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.30000001192092896,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Stars.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47348,
+  "sketchSha1": "4ec0107faf26863397903260e040947bbb2ec21a",
+  "numStrokes": 68,
+  "totalControlPoints": 1233,
+  "maskHistogram": {
+   "0x1/0x3": 13,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 160262,
+  "brushIndex": [
+   "0eb4db27-3f82-408d-b5a1-19ebd7d5b711"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.11250000447034836,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Streamers.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "c890e25aed475d32867ffac9e918576b78506421",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "44bb800a-fbc3-4592-8426-94ecb05ddec3"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 1.0499999523162842,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "ThickPaint.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "975829c37413aa17433914cdc7a64d277e9ad7e0",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "fdf0326a-c0d1-4fed-b101-9db0ff6d071f"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.7749999761581421,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Toon.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "2c6fe740adc5c1c249ec976896d4854da992db03",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "4391385a-df73-4396-9e33-31e4e4930b27"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.25999999046325684,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Velvet.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "a6eff3635e44df31d9b527a955c5b76dbbfea160",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "d229d335-c334-495a-a801-660ac8a87360"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.21250000596046448,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Waveform.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "1e0a9741024d3a302616fdf3bcb632e7c7fba319",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "10201aa3-ebc2-42d8-84b7-2e63f6eeb8ab"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.6000000238418579,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "Wire.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 47236,
+  "sketchSha1": "f31ea3174fe347a1d5889bcbb7f708368ae89b80",
+  "numStrokes": 67,
+  "totalControlPoints": 1231,
+  "maskHistogram": {
+   "0x1/0x3": 12,
+   "0x3/0x3": 55
+  },
+  "firstTimestamp": 59223,
+  "lastTimestamp": 137550,
+  "brushIndex": [
+   "4391385a-cf83-4396-9e33-31e4e4930b27"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": 1,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "GuideIndex",
+   "Mirror",
+   "SceneTransformInRoomSpace",
+   "SchemaVersion",
+   "ThumbnailCameraTransformInRoomSpace"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.14444375038146973,
+    0.4559040665626526,
+    0.5535954833030701,
+    1.0
+   ],
+   "size": 0.512499988079071,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 20,
+   "p0": [
+    -4.4149346351623535,
+    10.101761817932129,
+    2.5057051181793213
+   ],
+   "pressure0": 0.09354159235954285
+  }
+ },
+ {
+  "file": "OneStroke.tilt",
+  "headerSize": 16,
+  "headerVersion": 1,
+  "zipPrefixDelta": 16,
+  "entries": [
+   "thumbnail.png",
+   "data.sketch",
+   "metadata.json"
+  ],
+  "methods": [
+   0
+  ],
+  "sketchVersion": 5,
+  "sketchBytes": 204,
+  "sketchSha1": "848486e7c27ffe6689cd750ad05a74d896abbcdc",
+  "numStrokes": 1,
+  "totalControlPoints": 4,
+  "maskHistogram": {
+   "0x1/0x3": 1
+  },
+  "firstTimestamp": 24471,
+  "lastTimestamp": 25000,
+  "brushIndex": [
+   "2241cd32-8ba2-48a5-9ee7-2caef7e9ed62"
+  ],
+  "environment": "ab080599-e465-4a6d-8587-43bf495af68b",
+  "schemaVersion": null,
+  "metaKeys": [
+   "BrushIndex",
+   "EnvironmentPreset",
+   "SketchOrigin",
+   "ThumbnailCameraTransform"
+  ],
+  "firstStroke": {
+   "brushIndex": 0,
+   "color": [
+    0.19999998807907104,
+    0.19999998807907104,
+    0.9019607901573181,
+    1.0
+   ],
+   "size": 0.11249998956918716,
+   "smask": 1,
+   "cmask": 3,
+   "seed": null,
+   "flags": 0,
+   "ncp": 4,
+   "p0": [
+    -0.24375005066394806,
+    14.530625343322754,
+    9.5
+   ],
+   "pressure0": 1.0
+  }
+ }
+]

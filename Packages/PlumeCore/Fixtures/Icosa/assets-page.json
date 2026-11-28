@@ -1,0 +1,268 @@
+{
+ "assets": [
+  {
+   "authorId": "9WgyNrSWORR",
+   "authorName": "Nicolas Ångnell",
+   "name": "assets/0gKTA4R2yq9",
+   "description": "Like a great wise wolf of dragons.",
+   "createTime": "2018-08-28T19:01:32.139Z",
+   "updateTime": "2018-08-28T19:01:32.139Z",
+   "url": "https://api.icosa.gallery/v1/assets/0gKTA4R2yq9",
+   "assetId": "0gKTA4R2yq9",
+   "displayName": "Great Gray Dragon",
+   "visibility": "PUBLIC",
+   "tags": [
+    "animals",
+    "curated",
+    "tilt"
+   ],
+   "isCurated": true,
+   "thumbnail": {
+    "relativePath": "thumbnail.png",
+    "contentType": "image/png",
+    "url": "https://s3.us-east-005.backblazeb2.com/icosa-gallery/poly/0gKTA4R2yq9/thumbnail.png"
+   },
+   "triangleCount": 278936,
+   "license": "CREATIVE_COMMONS_BY",
+   "licenseVersion": "3.0",
+   "isIcosaGalleryCompatible": true,
+   "formats": [
+    {
+     "root": {
+      "relativePath": "sketch.tilt",
+      "contentType": "application/vnd-tiltbrush",
+      "url": "https://s3.us-east-005.backblazeb2.com/icosa-gallery/poly/0gKTA4R2yq9/sketch.tilt"
+     },
+     "resources": [],
+     "formatType": "TILT",
+     "role": "POLYGONE_TILT_FORMAT",
+     "isPreferredForDownload": false,
+     "isPreferredForGalleryViewer": false,
+     "isCorsAllowed": true
+    },
+    {
+     "root": {
+      "relativePath": "sketch.tilt",
+      "contentType": "application/octet-stream",
+      "url": "https://web.archive.org/web/20250101010101id_/https://poly.googleusercontent.com/downloads/c/fp/1602616976520340/0gKTA4R2yq9/9QxX78nef8w/sketch.tilt"
+     },
+     "resources": [],
+     "formatType": "TILT",
+     "role": "TILT_FORMAT",
+     "isPreferredForDownload": true,
+     "isPreferredForGalleryViewer": false,
+     "isCorsAllowed": false
+    }
+   ]
+  },
+  {
+   "authorId": "087SPSAjpC6",
+   "authorName": "Isaac Hilman",
+   "name": "assets/cd0RjfD2nAY",
+   "description": "",
+   "createTime": "2020-05-17T21:15:47.199Z",
+   "updateTime": "2020-05-17T21:15:47.199Z",
+   "url": "https://api.icosa.gallery/v1/assets/cd0RjfD2nAY",
+   "assetId": "cd0RjfD2nAY",
+   "displayName": "Sea Dragons",
+   "visibility": "PUBLIC",
+   "tags": [
+    "animals",
+    "curated",
+    "tilt"
+   ],
+   "isCurated": true,
+   "thumbnail": {
+    "relativePath": "thumbnail.png",
+    "contentType": "image/png",
+    "url": "https://s3.us-east-005.backblazeb2.com/icosa-gallery/poly/cd0RjfD2nAY/thumbnail.png"
+   },
+   "triangleCount": 356034,
+   "license": "CREATIVE_COMMONS_BY",
+   "licenseVersion": "3.0",
+   "isIcosaGalleryCompatible": true,
+   "formats": [
+    {
+     "root": {
+      "relativePath": "sketch.tilt",
+      "contentType": "application/octet-stream",
+      "url": "https://web.archive.org/web/20250101010101id_/https://poly.googleusercontent.com/downloads/c/fp/1619208560234589/cd0RjfD2nAY/6UTKf-NpJC5/sketch.tilt"
+     },
+     "resources": [],
+     "formatType": "TILT",
+     "role": "TILT_FORMAT",
+     "isPreferredForDownload": true,
+     "isPreferredForGalleryViewer": false,
+     "isCorsAllowed": false
+    },
+    {
+     "root": {
+      "relativePath": "sketch.tilt",
+      "contentType": "application/vnd-tiltbrush",
+      "url": "https://s3.us-east-005.backblazeb2.com/icosa-gallery/poly/cd0RjfD2nAY/sketch.tilt"
+     },
+     "resources": [],
+     "formatType": "TILT",
+     "role": "POLYGONE_TILT_FORMAT",
+     "isPreferredForDownload": false,
+     "isPreferredForGalleryViewer": false,
+     "isCorsAllowed": true
+    }
+   ]
+  },
+  {
+   "authorId": "fSZz3LMXxsC",
+   "authorName": "Bartosz Cichonski",
+   "name": "assets/c10Gpq1YdGC",
+   "description": "",
+   "createTime": "2018-10-06T02:10:19.766Z",
+   "updateTime": "2018-10-06T02:10:19.766Z",
+   "url": "https://api.icosa.gallery/v1/assets/c10Gpq1YdGC",
+   "assetId": "c10Gpq1YdGC",
+   "displayName": "Dragon innards",
+   "visibility": "PUBLIC",
+   "tags": [
+    "art",
+    "curated",
+    "tilt"
+   ],
+   "isCurated": true,
+   "thumbnail": {
+    "relativePath": "thumbnail.png",
+    "contentType": "image/png",
+    "url": "https://s3.us-east-005.backblazeb2.com/icosa-gallery/poly/c10Gpq1YdGC/thumbnail.png"
+   },
+   "triangleCount": 119492,
+   "license": "CREATIVE_COMMONS_BY",
+   "licenseVersion": "3.0",
+   "isIcosaGalleryCompatible": true,
+   "formats": [
+    {
+     "root": {
+      "relativePath": "sketch.tilt",
+      "contentType": "application/octet-stream",
+      "url": "https://web.archive.org/web/20250101010101id_/https://poly.googleusercontent.com/downloads/c/fp/1600597288199904/c10Gpq1YdGC/8dHbe2Ha5rB/sketch.tilt"
+     },
+     "resources": [],
+     "formatType": "TILT",
+     "role": "TILT_FORMAT",
+     "isPreferredForDownload": true,
+     "isPreferredForGalleryViewer": false,
+     "isCorsAllowed": false
+    },
+    {
+     "root": {
+      "relativePath": "sketch.tilt",
+      "contentType": "application/vnd-tiltbrush",
+      "url": "https://s3.us-east-005.backblazeb2.com/icosa-gallery/poly/c10Gpq1YdGC/sketch.tilt"
+     },
+     "resources": [],
+     "formatType": "TILT",
+     "role": "POLYGONE_TILT_FORMAT",
+     "isPreferredForDownload": false,
+     "isPreferredForGalleryViewer": false,
+     "isCorsAllowed": true
+    }
+   ]
+  },
+  {
+   "authorId": "9WgyNrSWORR",
+   "authorName": "Nicolas Ångnell",
+   "name": "assets/fixtureND001",
+   "description": "Like a great wise wolf of dragons.",
+   "createTime": "2018-08-28T19:01:32.139Z",
+   "updateTime": "2018-08-28T19:01:32.139Z",
+   "url": "https://api.icosa.gallery/v1/assets/0gKTA4R2yq9",
+   "assetId": "fixtureND001",
+   "displayName": "No Derivatives (fixture)",
+   "visibility": "PUBLIC",
+   "tags": [
+    "animals",
+    "curated",
+    "tilt"
+   ],
+   "isCurated": true,
+   "thumbnail": {
+    "relativePath": "thumbnail.png",
+    "contentType": "image/png",
+    "url": "https://s3.us-east-005.backblazeb2.com/icosa-gallery/poly/0gKTA4R2yq9/thumbnail.png"
+   },
+   "triangleCount": 278936,
+   "license": "CREATIVE_COMMONS_BY_ND",
+   "licenseVersion": "3.0",
+   "isIcosaGalleryCompatible": true,
+   "formats": [
+    {
+     "root": {
+      "relativePath": "sketch.tilt",
+      "contentType": "application/vnd-tiltbrush",
+      "url": "https://s3.us-east-005.backblazeb2.com/icosa-gallery/poly/0gKTA4R2yq9/sketch.tilt"
+     },
+     "resources": [],
+     "formatType": "TILT",
+     "role": "POLYGONE_TILT_FORMAT",
+     "isPreferredForDownload": false,
+     "isPreferredForGalleryViewer": false,
+     "isCorsAllowed": true
+    },
+    {
+     "root": {
+      "relativePath": "sketch.tilt",
+      "contentType": "application/octet-stream",
+      "url": "https://web.archive.org/web/20250101010101id_/https://poly.googleusercontent.com/downloads/c/fp/1602616976520340/0gKTA4R2yq9/9QxX78nef8w/sketch.tilt"
+     },
+     "resources": [],
+     "formatType": "TILT",
+     "role": "TILT_FORMAT",
+     "isPreferredForDownload": true,
+     "isPreferredForGalleryViewer": false,
+     "isCorsAllowed": false
+    }
+   ]
+  },
+  {
+   "authorId": "087SPSAjpC6",
+   "authorName": "Isaac Hilman",
+   "name": "assets/fixtureWB001",
+   "description": "",
+   "createTime": "2020-05-17T21:15:47.199Z",
+   "updateTime": "2020-05-17T21:15:47.199Z",
+   "url": "https://api.icosa.gallery/v1/assets/cd0RjfD2nAY",
+   "assetId": "fixtureWB001",
+   "displayName": "Wayback only (fixture)",
+   "visibility": "PUBLIC",
+   "tags": [
+    "animals",
+    "curated",
+    "tilt"
+   ],
+   "isCurated": true,
+   "thumbnail": {
+    "relativePath": "thumbnail.png",
+    "contentType": "image/png",
+    "url": "https://s3.us-east-005.backblazeb2.com/icosa-gallery/poly/cd0RjfD2nAY/thumbnail.png"
+   },
+   "triangleCount": 356034,
+   "license": "CREATIVE_COMMONS_0",
+   "licenseVersion": null,
+   "isIcosaGalleryCompatible": true,
+   "formats": [
+    {
+     "root": {
+      "relativePath": "sketch.tilt",
+      "contentType": "application/octet-stream",
+      "url": "https://web.archive.org/web/20250101010101id_/https://poly.googleusercontent.com/downloads/c/fp/1619208560234589/cd0RjfD2nAY/6UTKf-NpJC5/sketch.tilt"
+     },
+     "resources": [],
+     "formatType": "TILT",
+     "role": "TILT_FORMAT",
+     "isPreferredForDownload": true,
+     "isPreferredForGalleryViewer": false,
+     "isCorsAllowed": false
+    }
+   ]
+  }
+ ],
+ "totalSize": 153,
+ "nextPageToken": "2"
+}

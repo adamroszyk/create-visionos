@@ -1,0 +1,20 @@
+Create Brush
+Copyright 2026 100visionapps
+
+This product is based on the Tilt Brush technology.
+
+It includes source code ported from, and assets taken from, Tilt Brush
+(https://github.com/googlevr/tilt-brush), Copyright 2020 Google LLC,
+licensed under the Apache License, Version 2.0.
+
+Files that are ports of Tilt Brush code say so in their header comment and keep
+Google's copyright line. Brush textures and other assets copied from Tilt Brush
+are listed in Resources/THIRD_PARTY_ASSETS.md.
+
+Tilt Brush is a trademark of Google LLC. This product is not affiliated with,
+sponsored by or endorsed by Google. See docs/legal-and-licensing.md for the
+naming rules we follow (from the upstream BRAND_GUIDELINES.md).
+
+Compatibility notes about Open Brush (https://github.com/icosa-foundation/open-brush,
+Apache License 2.0) refer to its published file format. No Open Brush code is
+included unless a file header says otherwise.

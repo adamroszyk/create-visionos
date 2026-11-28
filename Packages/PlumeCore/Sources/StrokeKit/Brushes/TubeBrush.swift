@@ -1,0 +1,702 @@
+// Copyright 2026 100visionapps. Portions derived from Tilt Brush, Copyright 2020 Google LLC.
+// Licensed under the Apache License, Version 2.0. See LICENSE and NOTICE.
+//
+// Port of Assets/Scripts/Brushes/TubeBrush.cs (Wire, Toon, Disco, NeonPulse, LightWire,
+// ChromaticWave, Icing, Comet, Petal, Lofted, Spikes and the hidden tube variants).
+
+import Foundation
+import simd
+import PlumeMath
+import BrushKit
+
+enum TubeRegistration {
+  static let maker: BrushFactory.Maker? = { desc, xf, color, sizePS, seed, mode in
+    TubeBrush(desc: desc, xf: xf, color: color, sizePS: sizePS, seed: seed, mode: mode)
+  }
+}
+
+/// Unity's Mathf functions as Tilt Brush calls them: transcendentals evaluate in double
+/// precision and round to float; Sign(0) is +1.
+private enum TubeMathf {
+  @inline(__always) static func sin(_ f: Float) -> Float { Float(Foundation.sin(Double(f))) }
+  @inline(__always) static func cos(_ f: Float) -> Float { Float(Foundation.cos(Double(f))) }
+  @inline(__always) static func atan(_ f: Float) -> Float { Float(Foundation.atan(Double(f))) }
+  @inline(__always) static func pow(_ f: Float, _ p: Float) -> Float { Float(Foundation.pow(Double(f), Double(p))) }
+  @inline(__always) static func sign(_ f: Float) -> Float { f >= 0 ? 1 : -1 }
+  @inline(__always) static func ceilToInt(_ f: Float) -> Int { Int(Foundation.ceil(Double(f))) }
+}
+
+public final class TubeBrush: GeometryBrush {
+  static let TWOPI: Float = 2 * Mathf.pi
+
+  static let kMinimumMoveMeters_PS: Float = 5e-4
+  static let kUpperBoundVertsPerKnot = 12
+  static let kSolidAspectRatio: Float = 0.2
+
+  // Serialized prefab parameters.
+  public let capAspect: Float
+  public let pointsInClosedCircle: Int
+  public let endCaps: Bool
+  public let hardEdges: Bool
+  public let uvStyle: GeometryConfig.UVStyle
+  public let shapeModifier: GeometryConfig.TubeShapeModifier
+  /// Taper shape modifier only.
+  public let taperScalar: Float
+  /// Petal shape modifier only.
+  public let petalDisplacementAmt: Float
+  public let petalDisplacementExp: Float
+  /// Positive multiplier; despite the original's comment, higher makes breaks *less* likely.
+  public let breakAngleMultiplier: Float
+
+  public let vertsInClosedCircle: Int
+  public let vertsInCap: Int
+  private let radiusInZ: Bool
+
+  /// Per-vertex displacement directions for the silhouette modifiers (m_Displacements).
+  /// Only maintained when shapeModifier != .none. Never shrinks, like the original.
+  var displacements: [Vec3] = []
+
+  public init(desc: BrushDescriptor, xf: TrTransform, color: SIMD4<Float>, sizePS: Float,
+              seed: Int32, mode: BrushMode) {
+    var t = GeometryConfig.Tube()
+    if case .tube(let c) = desc.geometryConfig { t = c }
+    capAspect = t.capAspect
+    pointsInClosedCircle = t.pointsInClosedCircle
+    endCaps = t.endCaps
+    hardEdges = t.hardEdges
+    uvStyle = t.uvStyle
+    shapeModifier = t.shapeModifier
+    taperScalar = t.taperScalar
+    petalDisplacementAmt = t.petalDisplacementAmt
+    petalDisplacementExp = t.petalDisplacementExp
+    breakAngleMultiplier = t.breakAngleMultiplier
+    radiusInZ = desc.tubeStoreRadiusInTexcoord0Z
+
+    // Hard edges break verts along every seam; soft edges break a single vert so the UVs wrap.
+    vertsInClosedCircle = t.hardEdges ? t.pointsInClosedCircle * 2 : t.pointsInClosedCircle + 1
+    vertsInCap = t.endCaps ? t.pointsInClosedCircle : 0
+
+    // Start and end of circle are coincident, and need at least one more point.
+    assert(t.pointsInClosedCircle > 2)
+    assert(vertsInClosedCircle <= Self.kUpperBoundVertsPerKnot)
+
+    // TubeBrush never calls SetDoubleSided: always single-sided.
+    super.init(desc: desc, canBatch: true, upperBoundVertsPerKnot: Self.kUpperBoundVertsPerKnot * 2,
+               doubleSided: false, layout: Self.makeVertexLayout(radiusInZ: desc.tubeStoreRadiusInTexcoord0Z),
+               xf: xf, color: color, sizePS: sizePS, seed: seed, mode: mode)
+  }
+
+  // MARK: GeometryBrush API
+
+  static func makeVertexLayout(radiusInZ: Bool) -> VertexLayout {
+    var l = VertexLayout()
+    l.useColors = true
+    l.useNormals = true
+    l.useTangents = true
+    l.texcoord0 = TexcoordInfo(size: radiusInZ ? 3 : 2, semantic: radiusInZ ? .xyIsUvZIsDistance : .xyIsUv)
+    l.texcoord1 = TexcoordInfo(size: 0, semantic: .unspecified)
+    return l
+  }
+
+  public override var vertexLayout: VertexLayout { Self.makeVertexLayout(radiusInZ: radiusInZ) }
+
+  public override func resetBrushForPreview(_ localPointerXf: TrTransform) {
+    super.resetBrushForPreview(localPointerXf)
+    displacements.removeAll()
+  }
+
+  public override func spawnInterval(pressure01: Float) -> Float {
+    (desc.solidMinLengthMeters ?? 0.002) * POINTER_TO_LOCAL * TBUnits.metersToUnits
+      + (pressuredSize(pressure01) * Self.kSolidAspectRatio)
+  }
+
+  public override func controlPointsChanged(_ iKnot0: Int) {
+    // Updating a control point affects geometry generated by the previous knot (if any).
+    // The HasGeometry check also keeps us from backing up past knot 0.
+    var start = knots[iKnot0 - 1].hasGeometry ? iKnot0 - 1 : iKnot0
+
+    if onChangedFrameKnots(start) {
+      // The beginning knot turned into a break: step back a knot (MakeGeometry needs a previous).
+      start = max(1, start - 1)
+    }
+    onChangedMakeGeometry(start)
+    resizeGeometry()
+
+    if uvStyle == .stretch {
+      onChangedStretchUVs(start)
+    }
+
+    if shapeModifier != .none {
+      onChangedModifySilhouette(start)
+    }
+  }
+
+  // MARK: Framing
+
+  /// Fills in length, qFrame, nRight, nSurface and marks breaks (nVert/nTri = 0 or 1; the real
+  /// allocation happens in MakeGeometry). Returns true if the initial knot is a break.
+  func onChangedFrameKnots(_ iKnot0: Int) -> Bool {
+    var initialKnotContainsBreak = false
+
+    var prev = knots[iKnot0 - 1]
+    for iKnot in iKnot0 ..< knots.count {
+      var cur = knots[iKnot]
+
+      var shouldBreak = false
+
+      let vMove = cur.smoothedPos - prev.smoothedPos
+      cur.length = vMove.magnitude
+
+      if cur.length < Self.kMinimumMoveMeters_PS * TBUnits.metersToUnits * POINTER_TO_LOCAL {
+        shouldBreak = true
+      } else {
+        let nTangent = vMove / cur.length
+        cur.qFrame = BrushMath.computeMinimalRotationFrame(tangent: nTangent, previousFrame: prev.frame,
+                                                           bootstrap: cur.point.orientation)
+
+        // More break checking; replicates previous logic
+        if prev.hasGeometry && !previewMode {
+          let fWidthHeightRatio = cur.length / pressuredSize(cur.smoothedPressure)
+          let fBreakAngle = TubeMathf.atan(fWidthHeightRatio) * Mathf.rad2Deg * breakAngleMultiplier
+          let angle = Quat.angle(prev.qFrame, cur.qFrame)
+          if angle > fBreakAngle {
+            shouldBreak = true
+          }
+        }
+      }
+
+      if shouldBreak {
+        cur.qFrame = Quat(vector: .zero)
+        cur.nRight = .zero
+        cur.nSurface = .zero
+        if iKnot == iKnot0 {
+          initialKnotContainsBreak = true
+        }
+      } else {
+        cur.nRight = cur.qFrame.rotate(.unityRight)
+        cur.nSurface = cur.qFrame.rotate(.unityUp)
+      }
+
+      // Just mark whether or not the strip is broken; allocation happens next pass.
+      cur.nTri = shouldBreak ? 0 : 1
+      cur.nVert = shouldBreak ? 0 : 1
+      knots[iKnot] = cur
+      prev = cur
+    }
+
+    return initialKnotContainsBreak
+  }
+
+  // MARK: Geometry
+
+  /// Verts per segment: start cap, back circle, then one front circle per knot, end cap.
+  /// A knot's back circle is the previous knot's front circle (shared).
+  func onChangedMakeGeometry(_ iKnot0: Int) {
+    // Invariant: there is a previous knot.
+    var prev = knots[iKnot0 - 1]
+    for iKnot in iKnot0 ..< knots.count {
+      var cur = knots[iKnot]
+
+      cur.iTri = prev.iTri + prev.nTri
+      cur.iVert = prev.iVert + prev.nVert
+
+      if cur.hasGeometry {
+        cur.nVert = 0
+        cur.nTri = 0
+
+        let rt = cur.qFrame.rotate(.unityRight)
+        let up = cur.qFrame.rotate(.unityUp)
+        let fwd = cur.qFrame.rotate(.unityForward)
+
+        let isStart = !prev.hasGeometry
+        let isEnd = isPenultimate(iKnot)
+
+        // Verts, back half
+        let u0: Float, v0: Float, v1: Float
+        if isStart {
+          let random01 = rng.in01(Int32(cur.iVert - 1))
+          u0 = random01
+
+          let numV = desc.atlasV
+          let iAtlas = Int(random01 * 3331) % numV
+          v0 = Float(iAtlas) / Float(numV)
+          v1 = Float(iAtlas + 1) / Float(numV)
+
+          let prevSize = pressuredSize(prev.smoothedPressure)
+          let prevRadius = prevSize / 2
+          let prevCircumference = Self.TWOPI * prevRadius
+          let prevURate = desc.tile / prevCircumference
+          if endCaps {
+            makeCapVerts(&cur, pointsInClosedCircle,
+                         prev.smoothedPos - fwd * prevRadius * capAspect,
+                         prev.smoothedPos, prevRadius,
+                         u0, v0, v1, -prevURate,
+                         up, rt, fwd)
+          }
+          makeClosedCircle(&cur, prev.smoothedPos, prevRadius,
+                           pointsInClosedCircle, up, rt, fwd, u0, v0, v1)
+        } else {
+          // Share the previous knot's front circle.
+          cur.iVert -= vertsInClosedCircle
+          cur.nVert += vertsInClosedCircle
+
+          // Start and end verts wrap differently between soft and hard edge topology.
+          var iEdgeLoopStart = cur.iVert
+          var iEdgeLoopEnd = cur.iVert + vertsInClosedCircle - 1
+          if hardEdges {
+            iEdgeLoopStart = cur.iVert + 1
+            iEdgeLoopEnd = cur.iVert
+          }
+
+          let u0v0 = geometry.texcoord0[iEdgeLoopStart]
+          u0 = u0v0.x
+          v0 = u0v0.y
+          v1 = geometry.texcoord0[iEdgeLoopEnd].y
+        }
+
+        // Verts, front half
+        do {
+          let size = pressuredSize(cur.smoothedPressure)
+          let radius = size / 2
+          let circumference = Self.TWOPI * radius
+          let uRate = desc.tile / circumference
+
+          let u1 = u0 + cur.length * uRate
+          let center = cur.smoothedPos
+
+          makeClosedCircle(&cur, center, radius, pointsInClosedCircle, up, rt, fwd, u1, v0, v1)
+
+          if isEnd && endCaps {
+            makeCapVerts(&cur, pointsInClosedCircle,
+                         center + fwd * radius * capAspect,
+                         center, radius,
+                         u1, v0, v1, uRate,
+                         up, rt, fwd)
+          }
+        }
+
+        // Tris. BC: first vert of the back circle (after the start cap, if any).
+        // FC: first vert of the front circle.
+        let BC = isStart ? vertsInCap : 0
+        let FC = BC + vertsInClosedCircle
+
+        // Back cap
+        if isStart {
+          let CAP = 0
+          if hardEdges {
+            for i in 0 ..< vertsInCap {
+              let j = i * 2 + 1
+              let ii = (j + 1) % vertsInClosedCircle
+              appendTri(&cur, CAP + i, BC + j, BC + ii)
+            }
+          } else {
+            for i in 0 ..< vertsInCap {
+              let ii = i + 1
+              appendTri(&cur, CAP + i, BC + i, BC + ii)
+            }
+          }
+        }
+
+        // Cylinder
+        if hardEdges {
+          for i in 0 ..< pointsInClosedCircle {
+            let j = i * 2 + 1
+            let ii = (j + 1) % vertsInClosedCircle
+            appendTri(&cur, BC + j, FC + j, BC + ii)
+            appendTri(&cur, BC + ii, FC + j, FC + ii)
+          }
+        } else {
+          for i in 0 ..< (vertsInClosedCircle - 1) {
+            let ii = i + 1
+            appendTri(&cur, BC + i, FC + i, BC + ii)
+            appendTri(&cur, BC + ii, FC + i, FC + ii)
+          }
+        }
+
+        // Front cap
+        if isEnd {
+          let CAP = FC + vertsInClosedCircle
+          if hardEdges {
+            for i in 0 ..< vertsInCap {
+              let j = i * 2 + 1
+              let ii = (j + 1) % vertsInClosedCircle
+              appendTri(&cur, CAP + i, FC + ii, FC + j)
+            }
+          } else {
+            for i in 0 ..< vertsInCap {
+              let ii = i + 1
+              appendTri(&cur, CAP + i, FC + ii, FC + i)
+            }
+          }
+        }
+      }
+      knots[iKnot] = cur
+      prev = cur
+    }
+  }
+
+  // MARK: Stretch UVs
+
+  // The original notes that cap UVs are not special-cased here.
+  func onChangedStretchUVs(_ iChangedKnot: Int) {
+    // Back up to the start of the segment. Invariant: knot 0 never has geometry.
+    var knotSegmentStart = iChangedKnot
+    while knots[knotSegmentStart - 1].hasGeometry {
+      knotSegmentStart -= 1
+    }
+
+    while true {
+      let knotPastSegmentEnd = modifyStretchUVsOfSegment(knotSegmentStart)
+      if knotPastSegmentEnd >= knots.count {
+        break
+      }
+      knotSegmentStart = knotPastSegmentEnd
+    }
+  }
+
+  /// u = knot index within the segment / knots in segment, written to every vert of the knot,
+  /// including the shared back circle (so each circle ends up with the later knot's u).
+  func modifyStretchUVsOfSegment(_ initialSegmentKnot: Int) -> Int {
+    var totalNumKnots = 0
+    var endSegmentKnot = initialSegmentKnot
+    while endSegmentKnot < knots.count {
+      if !knots[endSegmentKnot].hasGeometry { break }
+      totalNumKnots += 1
+      endSegmentKnot += 1
+    }
+
+    var numKnots = 0
+    for iKnot in initialSegmentKnot ..< endSegmentKnot {
+      let cur = knots[iKnot]
+      let u = Float(numKnots) / Float(totalNumKnots)
+      for i in 0 ..< cur.nVert {
+        geometry.texcoord0[cur.iVert + i].x = u
+      }
+      numKnots += 1
+    }
+
+    return endSegmentKnot + 1
+  }
+
+  // MARK: Shape modifiers
+
+  /// TubeBrush.LoftedProfile: head/tail ramps for the DoubleSidedTaper ("Lofted") modifier.
+  struct LoftedProfile {
+    /// The number of knots at the start and end of the stroke.
+    static let kNumEndKnots = 5
+    /// The minimum number of knots required to draw anything.
+    static let kMinKnotCount = 3
+
+    let partialProgress: Float
+    let knotCount: Int
+
+    init(brush: GeometryBrush, firstKnotIndex: Int, lastKnotIndex: Int,
+         totalLength: Float, lastLength: Float, knots: [GeometryBrush.Knot]) {
+      // Partial progress towards emitting the next knot, so the shape changes continuously
+      // instead of popping as knots are added.
+      partialProgress = Mathf.clamp01(lastLength / brush.spawnInterval(pressure01: knots[lastKnotIndex].smoothedPressure))
+      knotCount = lastKnotIndex - firstKnotIndex + 1
+    }
+
+    func computeCurve(_ iKnot: Int, _ firstKnotIndex: Int, _ lastKnotIndex: Int,
+                      _ t: Float, _ tPrev: Float) -> Float {
+      // Not enough knots to make a meaningful shape.
+      if knotCount < Self.kMinKnotCount {
+        return 0
+      }
+
+      // The leading and trailing knot count.
+      let halfCount = TubeMathf.ceilToInt(min(Float(Self.kNumEndKnots), Float(knotCount) / 2.0))
+      let nextHalfCount = TubeMathf.ceilToInt(min(Float(Self.kNumEndKnots), Float(knotCount + 1) / 2.0))
+
+      // Segment-relative index; reverse index is 0 at the last knot.
+      let localIndex = iKnot - firstKnotIndex
+      let reverseIndex = knotCount - localIndex - 1
+      let nextReverseIndex = (knotCount + 1) - localIndex - 1
+
+      var curValue: Float = 1
+      var nextValue: Float = 1
+
+      // Current curve.
+      if localIndex < halfCount {
+        curValue = Float(localIndex) / (Float(halfCount) - 1)
+      } else if reverseIndex < halfCount {
+        curValue = max(0, Float(reverseIndex) - 1) / max(1, Float(halfCount) - 1)
+      }
+
+      // Curve immediately after the next knot is added.
+      if localIndex < nextHalfCount {
+        nextValue = Float(localIndex) / (Float(nextHalfCount) - 1)
+      } else if nextReverseIndex < nextHalfCount {
+        nextValue = max(0, Float(nextReverseIndex) - 1) / max(1, Float(nextHalfCount) - 1)
+      }
+
+      // The original's "ultra magical" 0.185 head-undulation fudge.
+      curValue = Mathf.lerp(curValue, nextValue, 0.185)
+
+      // Blend towards the next curve as the next knot comes into existence.
+      curValue = Mathf.lerp(curValue, nextValue, partialProgress)
+
+      // Attenuate while there are few knots.
+      let atten = Mathf.clamp01(
+        (Float(knotCount - Self.kMinKnotCount) + partialProgress)
+          / (Float(Self.kNumEndKnots) * 2 - Float(Self.kMinKnotCount)))
+      curValue *= atten
+
+      return Mathf.clamp01(curValue)
+    }
+  }
+
+  /// Post-processes vertex positions per segment (whole segment, every pass).
+  func onChangedModifySilhouette(_ iChangedKnot: Int) {
+    // Back up to the start of the segment. Invariant: knot 0 never has geometry.
+    var knotSegmentStart = iChangedKnot
+    while knots[knotSegmentStart - 1].hasGeometry {
+      knotSegmentStart -= 1
+    }
+
+    while true {
+      let knotPastSegmentEnd = modifySilhouetteOfSegment(knotSegmentStart)
+      if knotPastSegmentEnd >= knots.count {
+        break
+      }
+      knotSegmentStart = knotPastSegmentEnd
+    }
+  }
+
+  /// Returns the knot after the end of the segment.
+  ///
+  /// Quirk (kept on purpose): each knot's vertex range includes the shared back circle, so
+  /// knot k rewrites circle k-1 with its own centre, radius and curve. Final circles are
+  /// shifted one knot forward and the last two circles of a segment coincide.
+  func modifySilhouetteOfSegment(_ initialSegmentKnot: Int) -> Int {
+    // Find the last knot and how long this segment is.
+    var totalLength: Float = 0
+    var endSegmentKnot = initialSegmentKnot
+    while endSegmentKnot < knots.count {
+      let cur = knots[endSegmentKnot]
+      if !cur.hasGeometry { break }
+      totalLength += cur.length
+      endSegmentKnot += 1
+    }
+
+    // Specific to petal shape.
+    let petalAmtCacheValue = petalDisplacementAmt * POINTER_TO_LOCAL * baseSizePS
+
+    // Specific to the double taper shape.
+    var lofted: LoftedProfile?
+    if shapeModifier == .doubleSidedTaper {
+      let lastLength = distanceFromKnot(max(0, endSegmentKnot - 2), knots[endSegmentKnot - 1].point.position)
+      // "endSegmentKnot - 1" because the last knot does not generate geometry.
+      lofted = LoftedProfile(brush: self, firstKnotIndex: initialSegmentKnot, lastKnotIndex: endSegmentKnot - 1,
+                             totalLength: totalLength, lastLength: lastLength, knots: knots)
+    }
+
+    var distance: Float = 0
+    for iKnot in initialSegmentKnot ..< endSegmentKnot {
+      let cur = knots[iKnot]
+      let prev = knots[iKnot - 1]
+      let isStart = !prev.hasGeometry
+      let isEnd = isPenultimate(iKnot)
+
+      // t never reaches 0 (geometry knots have non-zero length); tPrev is in [0, 1).
+      let tPrev = distance / totalLength
+      distance += cur.length
+      let t = distance / totalLength
+
+      let numVerts = cur.nVert
+      for i in 0 ..< numVerts {
+        let vert = cur.iVert + i
+        let radius = pressuredSize(cur.smoothedPressure) / 2.0
+        let dir = displacements[vert]
+
+        // Skip start/end cap verts.
+        if endCaps {
+          if isStart && i < vertsInCap {
+            continue
+          }
+          // Quirk: a one-knot segment (start and end) has 2 caps, so its end cap is not
+          // recognised as complete and gets displaced.
+          let bEndCapGeometryIsComplete = (vertsInClosedCircle * 2 + vertsInCap) == numVerts
+          if isEnd && bEndCapGeometryIsComplete && i >= vertsInClosedCircle * 2 {
+            continue
+          }
+        }
+
+        var curve: Float = 0
+        var offset = Vec3.zero
+
+        switch shapeModifier {
+        case .doubleSidedTaper:
+          curve = lofted!.computeCurve(iKnot, initialSegmentKnot, endSegmentKnot - 1, t, tPrev)
+        case .sin:
+          curve = abs(TubeMathf.sin(t * Mathf.pi))
+        case .comet:
+          curve = TubeMathf.sin(t * 1.5 + 1.55)
+        case .taper:
+          curve = taperScalar * (1 - t)
+        case .petal:
+          curve = abs(TubeMathf.sin(t * Mathf.pi))
+          let displacement = TubeMathf.pow(t, petalDisplacementExp)
+          offset = geometry.normals[vert] * displacement * petalAmtCacheValue * cur.smoothedPressure
+        case .none:
+          break
+        }
+        geometry.vertices[vert] = offset + cur.smoothedPos + radius * dir * curve
+      }
+    }
+
+    return endSegmentKnot + 1
+  }
+
+  // MARK: Rings and caps
+
+  /// Cap verts all sit at the tip; there are always numPoints of them.
+  func makeCapVerts(_ k: inout Knot, _ numPoints: Int,
+                    _ tip: Vec3, _ circleCenter: Vec3, _ radius: Float,
+                    _ u0: Float, _ v0: Float, _ v1: Float, _ uRate: Float,
+                    _ up: Vec3, _ rt: Vec3, _ fwd: Vec3) {
+    // Length of diagonal between circle and tip
+    let diagonal = ((circleCenter + up * radius) - tip).magnitude
+    let u = u0 + uRate * diagonal
+
+    // Quirk: with capAspect 0 the dot is 0 and Sign(0) = +1, so both caps face forward.
+    let fwdNormal = TubeMathf.sign(simd_dot(tip - circleCenter, fwd)) * fwd
+    for i in 0 ..< numPoints {
+      // Endcap vert n's tangent points halfway between circle verts n and n+1.
+      let t = (Float(i) + 0.5) / Float(numPoints)
+      let theta = Self.TWOPI * t
+      let tan = -TubeMathf.cos(theta) * up + -TubeMathf.sin(theta) * rt
+      let uv = Vec2(u, Mathf.lerp(v0, v1, t))
+
+      var normal = fwdNormal
+      if hardEdges {
+        // For hard edges, use the same normal calculations as the other closed circles.
+        normal = -TubeMathf.cos(theta) * up + -TubeMathf.sin(theta) * rt
+      }
+
+      // The radius channel is 0 at the tip (it drives shader displacement, not geometry).
+      appendVert(&k, tip, normal.unityNormalized, color, tan, uv, 0)
+      appendDisplacement(k, fwdNormal)
+    }
+  }
+
+  func makeClosedCircle(_ k: inout Knot, _ center: Vec3, _ radius: Float, _ numPoints: Int,
+                        _ up: Vec3, _ rt: Vec3, _ fwd: Vec3,
+                        _ u: Float, _ v0: Float, _ v1: Float) {
+    if hardEdges {
+      makeClosedCircleHardEdges(&k, center, radius, numPoints, up, rt, fwd, u, v0, v1)
+    } else {
+      makeClosedCircleSoftEdges(&k, center, radius, numPoints, up, rt, fwd, u, v0, v1)
+    }
+  }
+
+  /// Soft rings have numPoints + 1 verts; the extra one only wraps the UVs.
+  func makeClosedCircleSoftEdges(_ k: inout Knot, _ center: Vec3, _ radius: Float, _ numPoints: Int,
+                                 _ up: Vec3, _ rt: Vec3, _ fwd: Vec3,
+                                 _ u: Float, _ v0: Float, _ v1: Float) {
+    // Clockwise when facing down the tangent; seam on the bottom.
+    let numVerts = numPoints + 1
+    for i in 0 ..< numVerts {
+      let t = Float(i) / Float(numVerts - 1)
+      // Ensure that the first and last verts are exactly coincident
+      let theta: Float = (t == 1) ? 0 : Self.TWOPI * t
+      let uv = Vec2(u, Mathf.lerp(v0, v1, t))
+      let off = -TubeMathf.cos(theta) * up + -TubeMathf.sin(theta) * rt
+
+      appendVert(&k, center + radius * off, off, color, fwd, uv, radius)
+      appendDisplacement(k, off.unityNormalized)
+    }
+  }
+
+  /// Hard rings have 2 * numPoints verts (per-face normals).
+  func makeClosedCircleHardEdges(_ k: inout Knot, _ center: Vec3, _ radius: Float, _ numPoints: Int,
+                                 _ up: Vec3, _ rt: Vec3, _ fwd: Vec3,
+                                 _ u: Float, _ v0: Float, _ v1: Float) {
+    for i in 0 ..< numPoints {
+      let t = Float(i) / Float(numPoints)
+
+      // Ensure that the first and last verts are exactly coincident
+      let theta: Float = (t == 0) ? 0 : Self.TWOPI * t
+
+      let tan = -TubeMathf.cos(theta) * up + -TubeMathf.sin(theta) * rt
+
+      let dTheta = Self.TWOPI / Float(numPoints) * 0.5
+      let off1 = -TubeMathf.cos(theta) * up + -TubeMathf.sin(theta) * rt
+      let nCur = -TubeMathf.cos(theta + dTheta) * up + -TubeMathf.sin(theta + dTheta) * rt
+      let nPrev = -TubeMathf.cos(theta - dTheta) * up + -TubeMathf.sin(theta - dTheta) * rt
+
+      // V for hard edges.
+      let prevFace = (i + (numPoints - 1)) % numPoints
+      var v = Mathf.lerp(v0, v1, Float(prevFace) / Float(numPoints) + (1.0 / Float(numPoints)))
+      var uv = Vec2(u, v)
+
+      appendVert(&k, center + radius * off1, nPrev, color, tan, uv, radius)
+      appendDisplacement(k, off1)
+
+      let currentFace = i
+      v = Mathf.lerp(v0, v1, Float(currentFace) / Float(numPoints))
+      uv = Vec2(u, v)
+
+      appendVert(&k, center + radius * off1, nCur, color, tan, uv, radius)
+      appendDisplacement(k, off1)
+    }
+  }
+
+  // MARK: Low-level append helpers
+
+  /// Records the displacement direction of the vert just appended to `k`.
+  func appendDisplacement(_ k: Knot, _ v: Vec3) {
+    if shapeModifier == .none {
+      return
+    }
+    let i = k.iVert + k.nVert - 1
+    if i >= displacements.count {
+      displacements.append(v)
+    } else {
+      displacements[i] = v
+    }
+  }
+
+  /// Appends or overwrites a vert and bumps the knot's vert count. Colour is the stroke's
+  /// Color32 as is (no pressure opacity); tangent w is always 1.
+  func appendVert(_ k: inout Knot, _ v: Vec3, _ n: Vec3, _ c: SIMD4<UInt8>,
+                  _ tan: Vec3, _ uv: Vec2, _ radius: Float) {
+    let i = k.iVert + k.nVert
+    k.nVert += 1
+    let uv4 = Vec4(uv.x, uv.y, radiusInZ ? radius : 0, 0)
+    let tan4 = Vec4(tan, 1)
+
+    if i == geometry.vertices.count {
+      geometry.vertices.append(v)
+      geometry.normals.append(n)
+      geometry.colors.append(c)
+      geometry.texcoord0.append(uv4)
+      geometry.tangents.append(tan4)
+    } else {
+      geometry.vertices[i] = v
+      geometry.normals[i] = n
+      geometry.colors[i] = c
+      geometry.texcoord0[i] = uv4
+      geometry.tangents[i] = tan4
+    }
+  }
+
+  func appendTri(_ k: inout Knot, _ t0: Int, _ t1: Int, _ t2: Int) {
+    let i = (k.iTri + k.nTri) * 3
+    k.nTri += 1
+    if i == geometry.tris.count {
+      geometry.tris.append(Int32(k.iVert + t0))
+      geometry.tris.append(Int32(k.iVert + t1))
+      geometry.tris.append(Int32(k.iVert + t2))
+    } else {
+      geometry.tris[i + 0] = Int32(k.iVert + t0)
+      geometry.tris[i + 1] = Int32(k.iVert + t1)
+      geometry.tris[i + 2] = Int32(k.iVert + t2)
+    }
+  }
+
+  func isPenultimate(_ iKnot: Int) -> Bool {
+    iKnot + 1 == knots.count || !knots[iKnot + 1].hasGeometry
+  }
+}

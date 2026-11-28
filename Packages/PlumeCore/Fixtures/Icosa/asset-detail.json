@@ -1,0 +1,55 @@
+{
+ "authorId": "9AxxBFnnx8O",
+ "authorName": "Avery XR",
+ "name": "assets/a0_pjmT_q0x",
+ "description": "I painted \"The Birth of Venus\" by Sandro Botticelli in Tilt Brush a couple month ago and it is the biggest and the most detailed painting I have ever done.\r\n\r\nI",
+ "createTime": "2018-01-29T02:54:51.540Z",
+ "updateTime": "2026-07-01T12:16:26.629Z",
+ "url": "https://api.icosa.gallery/v1/assets/a0_pjmT_q0x",
+ "assetId": "a0_pjmT_q0x",
+ "displayName": "The Birth of Venus",
+ "visibility": "PUBLIC",
+ "tags": [
+  "art",
+  "curated",
+  "tilt"
+ ],
+ "isCurated": true,
+ "thumbnail": {
+  "relativePath": "thumbnail.png",
+  "contentType": "image/png",
+  "url": "https://s3.us-east-005.backblazeb2.com/icosa-gallery/poly/a0_pjmT_q0x/thumbnail.png"
+ },
+ "triangleCount": 3868752,
+ "license": "CREATIVE_COMMONS_BY",
+ "licenseVersion": "3.0",
+ "isIcosaGalleryCompatible": true,
+ "formats": [
+  {
+   "root": {
+    "relativePath": "sketch.tilt",
+    "contentType": "application/octet-stream",
+    "url": "https://web.archive.org/web/20250101010101id_/https://poly.googleusercontent.com/downloads/c/fp/1619166156333675/a0_pjmT_q0x/0fRDD77PPHA/sketch.tilt"
+   },
+   "resources": [],
+   "formatType": "TILT",
+   "role": "TILT_FORMAT",
+   "isPreferredForDownload": true,
+   "isPreferredForGalleryViewer": false,
+   "isCorsAllowed": false
+  },
+  {
+   "root": {
+    "relativePath": "sketch.tilt",
+    "contentType": "application/vnd-tiltbrush",
+    "url": "https://s3.us-east-005.backblazeb2.com/icosa-gallery/poly/a0_pjmT_q0x/sketch.tilt"
+   },
+   "resources": [],
+   "formatType": "TILT",
+   "role": "POLYGONE_TILT_FORMAT",
+   "isPreferredForDownload": false,
+   "isPreferredForGalleryViewer": false,
+   "isCorsAllowed": true
+  }
+ ]
+}

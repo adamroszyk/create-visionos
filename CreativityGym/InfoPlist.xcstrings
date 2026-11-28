@@ -1,0 +1,177 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "comment" : "Bundle display name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Create Brush"
+          }
+        }
+      }
+    },
+    "CFBundleName" : {
+      "comment" : "Bundle name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CreativityGym"
+          }
+        }
+      }
+    },
+    "NSAccessoryTrackingUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush verfolgt deinen Stift oder deine Controller, damit du damit malen kannst."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush tracks your stylus or controllers so you can paint with them."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush sigue tu lápiz o tus mandos para que puedas pintar con ellos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush suit votre stylet ou vos manettes pour que vous puissiez peindre avec."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush はスタイラスやコントローラの位置を追跡して、それらで描けるようにします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush은 스타일러스 또는 컨트롤러를 추적하여 그것으로 그림을 그릴 수 있게 합니다."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush 会追踪你的触控笔或控制器，让你可以用它们绘画。"
+          }
+        }
+      }
+    },
+    "NSHandsTrackingUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush nutzt deine Handbewegungen, damit du mit den Händen malen und Farben wählen kannst."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush uses your hand movements so you can paint and pick colors with your hands."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush usa los movimientos de tus manos para que puedas pintar y elegir colores con ellas."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush utilise les mouvements de vos mains pour que vous puissiez peindre et choisir des couleurs avec vos mains."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush は手の動きを使って、手で描いたり色を選んだりできるようにします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush은 손 움직임을 사용하여 손으로 그림을 그리고 색상을 고를 수 있게 합니다."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush 会使用你的手部动作，让你可以用双手绘画和选择颜色。"
+          }
+        }
+      }
+    },
+    "NSWorldSensingUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush nutzt deine Umgebung, damit deine Bilder an ihrem Platz in deinem Raum bleiben."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush uses your surroundings to keep your paintings in place in your room."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush usa tu entorno para mantener tus pinturas en su sitio en tu habitación."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush utilise votre environnement pour garder vos peintures en place dans votre pièce."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush は周囲の環境を使って、作品を部屋の中の同じ場所に保ちます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush은 주변 환경을 사용하여 그림을 방 안의 제자리에 유지합니다."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create Brush 会使用你的周围环境，让你的画作保持在房间中的原位。"
+          }
+        }
+      }
+    },
+    "Create Brush Letter" : {
+
+    },
+    "Tilt Sketch" : {
+
+    }
+  },
+  "version" : "1.0"
+}
