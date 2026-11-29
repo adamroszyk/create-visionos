@@ -147,7 +147,11 @@ private func loadBrush(_ desc: BrushDescriptor, _ stroke: StrokeRecord) -> Geome
 }
 
 private func tris(_ g: GeometryPool, from t0: Int = 0, to t1: Int? = nil) -> [SIMD3<Int>] {
-  (t0 ..< (t1 ?? g.numTris)).map { SIMD3(Int(g.tris[3 * $0]), Int(g.tris[3 * $0 + 1]), Int(g.tris[3 * $0 + 2])) }
+  let end: Int = t1 ?? g.numTris
+  return (t0 ..< end).map { (t: Int) -> SIMD3<Int> in
+    let a = Int(g.tris[3 * t]), b = Int(g.tris[3 * t + 1]), c = Int(g.tris[3 * t + 2])
+    return SIMD3<Int>(a, b, c)
+  }
 }
 
 /// Maps vertices to ids by exact position, so faceted meshes can be checked for closure.
