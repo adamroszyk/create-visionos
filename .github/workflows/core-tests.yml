@@ -1,0 +1,21 @@
+name: Core tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  plumecore:
+    name: PlumeCore (macOS)
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Toolchain
+        run: |
+          xcodebuild -version
+          swift --version
+      - name: Test (optimized build)
+        working-directory: Packages/PlumeCore
+        run: swift test -c release -Xswiftc -enable-testing

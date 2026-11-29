@@ -1,0 +1,17 @@
+name: Brush difference
+description: A brush looks or behaves differently from Tilt Brush / Open Brush
+labels: [brush]
+body:
+  - type: input
+    id: brush
+    attributes:
+      label: Brush name
+    validations:
+      required: true
+  - type: textarea
+    id: diff
+    attributes:
+      label: What's different?
+      description: Side-by-side screenshots help a lot. `plume-render` can render a .tilt file on a Mac.
+    validations:
+      required: true

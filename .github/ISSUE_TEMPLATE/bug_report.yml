@@ -1,0 +1,39 @@
+name: Bug report
+description: Something doesn't work or looks wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Pick the Fire brush\n2. Paint a stroke near a wall\n3. ..."
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - Apple Vision Pro (App Store build)
+        - Apple Vision Pro (built from source)
+        - visionOS simulator
+        - Mac (PlumeCore / plume-render)
+    validations:
+      required: true
+  - type: dropdown
+    id: input
+    attributes:
+      label: Input
+      options: [Hands, Logitech Muse, PS VR2 Sense, Not input related]
+  - type: input
+    id: versions
+    attributes:
+      label: visionOS / Xcode version and commit
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots, video, or a .tilt file

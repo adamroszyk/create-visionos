@@ -1,5 +1,9 @@
 # Create: Spatial Paint Drawing
 
+[![Core tests](https://github.com/adamroszyk/create-visionos/actions/workflows/core-tests.yml/badge.svg)](https://github.com/adamroszyk/create-visionos/actions/workflows/core-tests.yml) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE) [![App Store](https://img.shields.io/badge/App_Store-Create-black?logo=apple)](https://apps.apple.com/app/id6825845768)
+
+<p align="center"><img src="docs/media/create-demo.gif" width="600" alt="Real Apple Vision Pro capture: castle towers, houses and golden dragons painted with Create's building brushes in a living room"></p>
+
 **Paint with light in your room.** Create is a native Apple Vision Pro app for painting in 3D with your hands, a Logitech Muse stylus or PS VR2 Sense controllers. It is a from-scratch Swift and Metal rewrite of Google's open-source Tilt Brush, and it opens Tilt Brush and Open Brush `.tilt` sketches.
 
 This repository is the full source of **Create 1.1**, the version on the App Store:
@@ -37,8 +41,10 @@ Hand tracking, the stylus and the controllers only work on a real headset. See [
 The core logic and the renderer are Swift packages that build and test on any Mac:
 
 ```bash
-cd Packages/PlumeCore && swift test
+cd Packages/PlumeCore && swift test -c release -Xswiftc -enable-testing
 ```
+
+That runs all 537 core tests. Use the optimized (`-c release`) build: a few geometry tests replay whole castle and craft strokes and take minutes without optimization. `-enable-testing` keeps `@testable import` working.
 
 Render a `.tilt` sketch offscreen on the Mac GPU with the same engine:
 
@@ -58,7 +64,7 @@ swift run plume-render ../PlumeCore/Fixtures/TiltBrush/PerfTest/Light.tilt light
 | `Packages/PlumeRender` | The Metal renderer (visionOS and macOS) and the `plume-render` offscreen CLI |
 | `Resources/` | Brush textures, environments, starters and samples ([attribution](Resources/THIRD_PARTY_ASSETS.md), [sample credits](Resources/Samples/samples.json)) |
 | `Tools/` | Python tools: `import_upstream.py` regenerates brush and environment data from a Tilt Brush checkout, plus doc and catalog generators |
-| `docs/` | Engineering docs: [context](docs/CONTEXT.md), [architecture decisions](docs/adr/), [shader porting guide](docs/shader-porting-guide.md), [brush catalog](docs/06-brush-catalog.md), research and specs |
+| `docs/` | Engineering docs (see also [CONTRIBUTING](CONTRIBUTING.md)): [context](docs/CONTEXT.md), [architecture decisions](docs/adr/), [shader porting guide](docs/shader-porting-guide.md), [brush catalog](docs/06-brush-catalog.md), research and specs |
 
 "Plume" was the engine's codename before the app was named Create, so you'll see it in package and type names.
 
