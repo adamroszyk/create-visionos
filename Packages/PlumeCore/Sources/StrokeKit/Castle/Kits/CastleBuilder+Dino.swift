@@ -73,9 +73,15 @@ extension CastleBuilder {
         let t2 = t * t, t3 = t2 * t
         let a = p1 * 2
         let b = (p2 - p0) * t
-        let c = (p0 * 2 - p1 * 5 + p2 * 4 - p3) * t2
-        let d = (p1 * 3 - p0 - p2 * 3 + p3) * t3
-        out.append((a + b + c + d) * 0.5)
+        // Split into typed steps (same evaluation order) so older compilers type-check it quickly.
+        let c1: SIMD4<Float> = p0 * 2 - p1 * 5
+        let c2: SIMD4<Float> = c1 + p2 * 4 - p3
+        let c: SIMD4<Float> = c2 * t2
+        let d1: SIMD4<Float> = p1 * 3 - p0
+        let d2: SIMD4<Float> = d1 - p2 * 3 + p3
+        let d: SIMD4<Float> = d2 * t3
+        let sum: SIMD4<Float> = a + b + c + d
+        out.append(sum * 0.5)
       }
     }
     out.append(ctrl[ctrl.count - 1])

@@ -13,12 +13,14 @@ extension CraftBuilder {
 
   func wisteria() {
     let vine = Self.mix(Self.bark, tone(s: 0.3, v: 0.45), 0.2)
-    spineTube(sides: 7, radius: { smp in
-      max(self.size * 0.03, self.girth(smp) * 0.07) * self.taper(smp.s, start: self.size * 0.4, end: self.size * 1.5,
-                                                                floor: 0.35)
-    }, finish: { smp, a in
+    spineTube(sides: 7, radius: { (smp: CraftPath.Sample) -> Float in
+      let r: Float = max(self.size * 0.03, self.girth(smp) * 0.07)
+      return r * self.taper(smp.s, start: self.size * 0.4, end: self.size * 1.5, floor: 0.35)
+    }, finish: { (smp: CraftPath.Sample, a: Float) -> CraftFinish in
       // A twisted woody vine.
-      CraftFinish(vine * (0.85 + 0.15 * sin(a * 2 * .pi * 2 + smp.s / self.size * 3)), gloss: 0.08)
+      let twist: Float = a * 2 * .pi * 2 + smp.s / self.size * 3
+      let w: Float = 0.85 + 0.15 * sin(twist)
+      return CraftFinish(vine * w, gloss: 0.08)
     })
     let down = -Self.worldUp
     let leafC = Self.mix(SIMD3(0.4, 0.62, 0.28), tone(s: 0.4), 0.1)
@@ -144,13 +146,18 @@ extension CraftBuilder {
     for k in 0 ..< 3 {
       let phase = Float(k) / 3 * 2 * .pi
       let c = colors[k]
-      offsetTube(from: 0, to: path.length, step: pitch / 18, sides: 7, offset: { smp in
+      offsetTube(from: 0, to: path.length, step: pitch / 18, sides: 7, offset: { (smp: CraftPath.Sample) -> Vec3 in
         // Each strand weaves side to side and over and under: the classic three-strand plait.
-        let th = smp.s / pitch * 2 * .pi + phase
-        let g = self.girth(smp)
-        return smp.b * (g * 0.34 * sin(th)) + smp.n * (g * 0.16 * sin(2 * th))
-      }, radius: { smp in self.girth(smp) * 0.2 }, finish: { smp, a in
-        CraftFinish(c * (0.86 + 0.14 * sin((a * 4 + smp.s / R0 * 1.6) * 2 * .pi)), gloss: 0.15)
+        let th: Float = smp.s / pitch * 2 * .pi + phase
+        let g: Float = self.girth(smp)
+        let side: Float = g * 0.34 * sin(th)
+        let over: Float = g * 0.16 * sin(2 * th)
+        return smp.b * side + smp.n * over
+      }, radius: { (smp: CraftPath.Sample) -> Float in self.girth(smp) * 0.2 },
+      finish: { (smp: CraftPath.Sample, a: Float) -> CraftFinish in
+        let wave: Float = (a * 4 + smp.s / R0 * 1.6) * 2 * .pi
+        let w: Float = 0.86 + 0.14 * sin(wave)
+        return CraftFinish(c * w, gloss: 0.15)
       })
     }
     let band = tone(s: 0.6, v: 0.5)

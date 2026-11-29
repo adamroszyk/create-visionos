@@ -85,9 +85,15 @@ struct CraftPath {
     let t2 = t * t, t3 = t2 * t
     let a = 2 * p1
     let b = (p2 - p0) * t
-    let c = (2 * p0 - 5 * p1 + 4 * p2 - p3) * t2
-    let d = (3 * p1 - p0 - 3 * p2 + p3) * t3
-    return (a + b + c + d) * 0.5
+    // Split into typed steps (same evaluation order) so older compilers type-check it quickly.
+    let c1: Vec3 = 2 * p0 - 5 * p1
+    let c2: Vec3 = c1 + 4 * p2 - p3
+    let c: Vec3 = c2 * t2
+    let d1: Vec3 = 3 * p1 - p0
+    let d2: Vec3 = d1 - 3 * p2 + p3
+    let d: Vec3 = d2 * t3
+    let sum: Vec3 = a + b + c + d
+    return sum * 0.5
   }
 
   /// The spine at arc length `s` (clamped), interpolated between samples.
